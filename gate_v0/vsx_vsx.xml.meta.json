@@ -1,0 +1,20 @@
+{
+  "accessed": "2026-12-17T23:39:40Z",
+  "content_type": "text/xml; charset=utf-8",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "dec": -32.344656,
+      "format": "xml",
+      "ra": 112.531007,
+      "radius": 0.01,
+      "tomag": 20,
+      "view": "api.list"
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://www.aavso.org/vsx/index.php"
+  },
+  "sha256": "7053e0a8ef355016324421c7275e7b02381b3eaafe5b1f24e98024efdbf79c10",
+  "size": 53
+}

@@ -1,0 +1,16 @@
+{
+  "accessed": "2026-12-17T23:29:16Z",
+  "content_type": "application/json",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "q": "\"CPD-32 1508\" OR \"HD 59756\" OR \"HIC 36459\" OR \"LS 469\" OR \"HD 059756\" OR \"HD59756\" OR \"HIP36459\" OR \"TIC112728215\"",
+      "size": 25
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records"
+  },
+  "sha256": "cb9551237f6ab63a2c361d684f507eb6f9f8078942f499c5ea35ac99c6269459",
+  "size": 572
+}

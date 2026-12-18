@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T23:18:53Z",
+  "content_type": "text/csv;charset=UTF-8",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "select b.oid,b.main_id,r.bibcode,r.title from basic as b JOIN has_ref as h ON h.oidref=b.oid JOIN ref as r ON r.oidbib=h.oidbibref WHERE 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',112.53100713,-32.34465593,0.00222222))",
+      "REQUEST": "doQuery"
+    },
+    "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+  },
+  "sha256": "e7aa8841c9870d33d3f5bdbd6edb43832de36a2acfcf17894f05d85138e29dee",
+  "size": 2834
+}

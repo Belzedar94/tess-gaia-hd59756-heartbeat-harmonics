@@ -1,0 +1,13 @@
+{
+  "accessed": "2026-12-17T23:21:26Z",
+  "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records/24842129/files/objects.csv/content"
+  },
+  "sha256": "dbc08a7144529bb3a4b5ae7ebd4c97170631c2bea0f7695a132f3bf94d9390fe",
+  "size": 15624
+}

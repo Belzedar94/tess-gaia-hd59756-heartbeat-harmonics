@@ -1,0 +1,122 @@
+{
+  "page": [
+    [
+      25227812,
+      "HR 1944 (HD 37643): a bright candidate heartbeat binary with a 5.247-day period"
+    ],
+    [
+      25134781,
+      "Gaia DR4 Cross-Matching, Epoch-Data Confirmation, and Period-Alias Resolution for Fourteen TESS Eclipsing-Binary Candidates (OEJV No. 284 \u2014 v2 Data & Source Archive)"
+    ],
+    [
+      24698348,
+      "Negative Results, Vetted Exclusions, and Two-Sector TESS Heartbeat Benchmark (HB32 / 429)"
+    ],
+    [
+      24547891,
+      "Gaia DR3 orbital predictions and TESS eclipse detections for long-period companions (deposited before Gaia DR4)"
+    ],
+    [
+      21299319,
+      "Pulsating stars in binaries"
+    ],
+    [
+      19682498,
+      "A Dissection of the Solar System from the Sun to the Oort Cloud using 1155-Dimensional Tensor Mechanics, Hamzah Equation."
+    ],
+    [
+      19382323,
+      "The Earth Does not Orbit the Sun. The Structure of Planetary Systems Resembles a Drilling Bit, in which the Star Forms the Diamond Tip and the Planets Act as Ball Bearings within the Grooves. What a Local Observer Perceives as Planetary Rotation Is, in Reality and External Observer, the Forward, Drill-Like Penetration of the Spacetime Fabric by the System Itself, whilst the Planets Remain in a Fixed yet Loosely Seated State within those Grooves via the 1155-Dimensional Tensor Mechanics of the Hamzah Equation."
+    ],
+    [
+      18652273,
+      "Galactic Resonance: Scale Brahim Lattice to Astronomical Scales"
+    ],
+    [
+      17970258,
+      "Constraint Knots and the Earth Pulse A Constraint‑First Framework for Persistent Order Across Physics, Geology, Cognition, and Planetary Oscillation"
+    ],
+    [
+      17698976,
+      "The Φ-Sync Principle Golden Ratio Mechanics as the Universal Law of Consciousness Development"
+    ],
+    [
+      17315090,
+      "The new collection of TESS massive heartbeat stars with TEOs"
+    ],
+    [
+      15661542,
+      "226. Heartbeat stars"
+    ],
+    [
+      15492075,
+      "Variability Census of Legacy Catalogs: New Pulsating Variables and Eclipsing Binaries"
+    ],
+    [
+      13857843,
+      "Eccentric ellipsoidal variables (EEVs, \"heartbeat stars\") and their tidally excited oscillations (TEOs)"
+    ],
+    [
+      13208625,
+      "Variability of HgMn stars through the eyes of TESS"
+    ],
+    [
+      3700008,
+      "Early Miocene Gastropods from the Felli Section (Proto-Mediterranean Sea NW Greece)"
+    ],
+    [
+      25139782,
+      "22 heartbeat star candidates with orbits of 3 to 26 days from Gaia DR4, 13 of them confirmed by TESS"
+    ],
+    [
+      25091874,
+      "183 heartbeat star candidates with orbits of 29 to 872 days from Gaia DR4, 82 of them confirmed by ASAS-SN"
+    ],
+    [
+      25082086,
+      "Gaia DR4 Double-Lined Binaries: A Mass-Table Join Error, Eccentric Short-Period Systems, Gaia-Derived 3D Masses, and Contamination of the Compact-Companion Table (AS-039)"
+    ],
+    [
+      24985622,
+      "Ninety-eight Gaia DR3 spectroscopic binaries tied to their TESS light curves by orbital phase"
+    ],
+    [
+      24842129,
+      "Variable-star and binary-star results from public survey data, with dated novelty checks"
+    ],
+    [
+      24737005,
+      "Eclipsing binaries, eclipsing-binary candidates and new variable stars from a TESS light-curve search"
+    ],
+    [
+      23351697,
+      "Eclipses by appointment: 104 uncatalogued eclipsing systems from TESS and Gaia DR3 - data and code"
+    ],
+    [
+      18688159,
+      "Earth is not a Lifeless Mass of Rock, But an Intelligent Bio-Quantum Chip."
+    ],
+    [
+      18663567,
+      "Earth is not a Lifeless Mass of Rock, But an Intelligent Bio-Quantum Chip."
+    ]
+  ],
+  "receipt": {
+    "accessed": "2026-12-17T23:21:00Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"heartbeat\" AND (\"TESS\" OR \"Gaia\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "116710c9df9f8821bc5912f7497909bf5ba384d6c7c594d4938ff106c1f82eb6",
+    "size": 15360203
+  },
+  "total": 28
+}

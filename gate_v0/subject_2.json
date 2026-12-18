@@ -1,0 +1,122 @@
+{
+  "page": [
+    [
+      25134781,
+      "Gaia DR4 Cross-Matching, Epoch-Data Confirmation, and Period-Alias Resolution for Fourteen TESS Eclipsing-Binary Candidates (OEJV No. 284 \u2014 v2 Data & Source Archive)"
+    ],
+    [
+      25112916,
+      "Full-Sky NASA TESS Validation and 10-Year Joint Ephemerides for Ten New ESA Gaia DR4 Transiting Giant Planet Candidates"
+    ],
+    [
+      24851461,
+      "V0349 Cas (Gaia DR4 2008809775475447808): Offline-Reproducible Data, Verification Code, and Preprint"
+    ],
+    [
+      24547891,
+      "Gaia DR3 orbital predictions and TESS eclipse detections for long-period companions (deposited before Gaia DR4)"
+    ],
+    [
+      25335667,
+      "Research note: Gaia DR4 6056496219239401472 - nothing shows the unseen companion is dark; it may be an ordinary star"
+    ],
+    [
+      25331124,
+      "Research note: Gaia DR4 1978233490987959040 - tidally stretched star in a 5.08-day binary; companion not shown dark"
+    ],
+    [
+      25328014,
+      "Research note: Gaia DR4 2004407227848202112 - tidally stretched star with an unidentified 1.8-solar-mass companion, not shown dark"
+    ],
+    [
+      25327985,
+      "Research note: Gaia DR4 4043730160367636736 - a distant giant star with an unseen ~1.4-solar-mass companion candidate"
+    ],
+    [
+      25319466,
+      "Imaging-Supported Statistical Validation of the Warm 6.52-day Sub-Neptune TOI-4071 b (TOI-4071.01) Orbiting the Active Early-K Dwarf TYC 3069-1114-1 (TIC 115182469)"
+    ],
+    [
+      25289913,
+      "TYC 7113-457-1: a red giant tidally distorted by a dim companion heavier than itself"
+    ],
+    [
+      25260040,
+      "Lower-Mass-Gap and Compact-Companion Candidates beyond Standard Gaia DR4 Two-Body Orbits: Joint Astrometric-Spectroscopic Orbit Inversion, Line-Blanketed SED Vetting, and Six False-Positive Classes"
+    ],
+    [
+      25259560,
+      "ELG-58: A Nearby 7.096-Hour M4.5V Binary Hosting a Candidate Cool White Dwarf Companion"
+    ],
+    [
+      25245690,
+      "Gaia DR4 single-lined orbits with brown-dwarf minimum masses, tested with TESS: most orbits above significance 20 are real, but few are seen edge-on"
+    ],
+    [
+      25243224,
+      "Two Bright (G = 11.5) Gaia DR4 x TESS Non-Eclipsing Ellipsoidal Dark Compact-Companion Candidates (TIC 435074133 and TIC 100518083)"
+    ],
+    [
+      25236636,
+      "TESS light curves of two candidate ellipsoidal binaries: HD 240735 and HD 240887"
+    ],
+    [
+      25139782,
+      "22 heartbeat star candidates with orbits of 3 to 26 days from Gaia DR4, 13 of them confirmed by TESS"
+    ],
+    [
+      25137354,
+      "Three Paradigma 'Mapping the Universe' candidates: an independent check (2026)"
+    ],
+    [
+      25111235,
+      "TIC 220555302 c: Unboosted Statistical Validation and Eleven-Sector TESS Characterization of a 3.73 R_earth Warm Neptune Orbiting a Solar-Type Dwarf"
+    ],
+    [
+      25108168,
+      "TOI-6284.04 (TIC 286763141.04): Discovery and Unboosted Statistical Validation of an Innermost 0.634 R_earth Sub-Earth in a Compact Four-Planet Candidate Nearby M-Dwarf System"
+    ],
+    [
+      25110421,
+      "An All-Sky 91,515-Star Gaia DR4 Census of Short-Timescale Blue Compact Variables: A 67.2-Minute Double-Eclipsing HW Vir Binary, an Ellipsoidal sdB+WD Candidate, and an Isolated ZZ Ceti Pulsator"
+    ],
+    [
+      25104336,
+      "A Probable Neutron-Star Impostor: A Red Giant's Gaia Wobble Is Too Small"
+    ],
+    [
+      25104052,
+      "Gaia's Earlier Light Curves Find 50% More 4\u201310-Year Orbits Than ZTF Alone"
+    ],
+    [
+      25103977,
+      "Gaia's Compact-Companion Mass Ratios Are Overstated, Leaving 44 of 262 Top Candidates Secure"
+    ],
+    [
+      25091874,
+      "183 heartbeat star candidates with orbits of 29 to 872 days from Gaia DR4, 82 of them confirmed by ASAS-SN"
+    ],
+    [
+      25082593,
+      "TIC 233056078 b: Unboosted Statistical Validation of a 1.178-Day Lava-World Super-Earth in the Northern TESS Continuous Viewing Zone"
+    ]
+  ],
+  "receipt": {
+    "accessed": "2026-12-17T23:27:00Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"Gaia DR4\" AND (\"ellipsoidal\" OR \"heartbeat\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "0df5e2b9ccbb613173676ded70c889e179e4eea715c164faeb266b45a33638cb",
+    "size": 201633
+  },
+  "total": 42
+}

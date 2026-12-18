@@ -1,0 +1,57 @@
+from tidal import *
+import tess
+def centers(d,t):
+ rows=[]
+ for r in d.itertuples():
+  par=params(r)
+  a=t[t.source_id==r.source_id]
+  per=par[3]-2400000.5
+  for s in a.itertuples():
+   mid=(s.t_max+s.t_min)*.5
+   n=round((mid-per)/r.period)
+   t0=per+n*r.period
+   edge=min(t0-s.t_min,s.t_max-t0)
+   if edge<-.02*r.prp:continue
+   tab=np.arange(s.t_min,s.t_max,.1)+2400000.5
+   design0=design(tab,par,r.inclination if np.isfinite(r.inclination) else 90)[:,1]*(1-r.eccentricity)**3
+   amp=np.std(design0-np.polyval(np.polyfit(tab-t0-2400000.5,design0,1),tab-t0-2400000.5))
+   score=amp*np.minimum(1,1.3*(edge+.6)/min(5.,r.prp*.25+.3))/np.sqrt(s.rank)/(1+abs(n*r.period_error)/r.prp)
+   rows.append([r.source_id,s.target_name,s.sequence_number,r.Index,r.set,s.provenance_name,t0-56999.5,edge,r.prp,score,s.dataURL])
+ x=pd.DataFrame(rows,columns='source_id tic sector idx set src t0 edge prp score url'.split()).sort_values('score',ascending=False)
+ return x
+def one(s,d):
+ r=d.iloc[s.idx]
+ t,y=tess.phot(s.url)
+ if len(t)<90:return
+ f=np.floor((t-t.min())/.048)
+ u=np.unique(f)
+ b=np.array([[np.median(t[f==v]),np.median(y[f==v])] for v in u if np.sum(f==v)>=min(3,np.median(np.diff(t))**-1*.02)])
+ if len(b)<42:return
+ tt,yy=b.T
+ a=params(r);i=r.inclination if np.isfinite(r.inclination) else 90
+ ph=(tt-s.t0+r.period/2)%r.period-r.period/2
+ g=design(tt+2457000,a,i)
+ el=g[:,1]*(1-r.eccentricity)**3
+ X=np.column_stack([np.ones(len(tt)),(tt-np.mean(tt))/np.ptp(tt),el])
+ y0=yy*1e3
+ v,e,res,m=reg(X,y0,np.ones(len(tt))*.08,6)
+ # effective error from 0.6-day blocks; no multiple testing significance assigned here
+ ew=X[m];yres=res[m]
+ J=np.linalg.pinv(ew.T@ew)@ew.T
+ num=np.floor((tt[m]-tt.min())/.6).astype(int)
+ ec=np.linalg.norm(np.bincount(num,weights=J[2]*yres))
+ ef=max(ec,e[2],.001)
+ peak=np.sum(abs(ph)<.11*r.prp)
+ return [r.source_id,s.idx,s.tic,s.sector,len(t),len(tt),peak,np.min(abs(ph))/r.prp,v[2],ef,v[2]/ef,robust(y0),robust(res[m]),np.quantile(y0,.008),np.quantile(y0,.992),r.TEV/1000,s.t0]
+def go():
+ d=df(W/'z_targets.csv')
+ t=tess.best(df(C/'tess/z_all.csv'))
+ x=centers(d,t)
+ z=x.groupby('source_id').head(2).sort_values(['idx','sector'])
+ z.to_csv(W/'z_windows.csv',index=False)
+ print('windows',len(x),'sources',z.source_id.nunique(),'star sectors',len(z),flush=True)
+ a=pool(lambda v:one(v,d),z.itertuples(),3)
+ q=pd.DataFrame([i for i in a if i],columns='source_id idx tic sector n m peak sep ev err z scatter resid lo hi predicted t0'.split())
+ q.to_csv(W/'z_events.csv',index=False)
+ print(q.sort_values('z',ascending=False).drop(columns=['source_id','n','m','t0']).head(11).round(3).to_string(index=False))
+if __name__=='__main__':go()

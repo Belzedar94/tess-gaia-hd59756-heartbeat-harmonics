@@ -1,0 +1,16 @@
+{
+  "request": {
+    "url": "https://export.arxiv.org/api/query",
+    "get": {
+      "search_query": "all:\"TIC 112728215\" OR all:\"HIP 36459\" OR all:\"Gaia DR3 5592935107537583488\" OR all:\"2MASS J07300744-3220408\" OR all:\"ALS   469\" OR all:\"CD-32  4081\" OR all:\"CPC 17  3398\" OR all:\"CPD-32  1508\" OR all:\"GSC 07109-03414\" OR all:\"HD  59756\" OR all:\"HIC  36459\" OR all:\"LS  469\" OR all:\"PPM 284028\" OR all:\"SAO 198058\" OR all:\"TD1 10323\" OR all:\"TYC 7109-3414-1\" OR all:\"uvby98 100059756\" OR all:\"Gaia DR1 5592935103232857856\" OR all:\"UCAC4 289-022218\" OR all:\"GEN# +1.00059756\" OR all:\"Gaia DR2 5592935107537583488\" OR all:\"ALS 469\" OR all:\"CD-32 4081\" OR all:\"CPC 17 3398\" OR all:\"CPD-32 1508\" OR all:\"HD 59756\" OR all:\"HIC 36459\" OR all:\"LS 469\" OR all:\"HD 059756\" OR all:\"HD59756\" OR all:\"HIP36459\" OR all:\"TIC112728215\" OR all:\"07300744-3220408\" OR all:\"073007-3220.7\" OR all:\"5592935107537583488\" OR all:\"5592935103232857856\" OR all:\"112728215\" OR all:\"J073007.44-322040\" OR all:\"073007.44-322040\" OR all:\"J073007-322040\"",
+      "max_results": 25
+    },
+    "post": null,
+    "headers": null
+  },
+  "accessed": "2026-12-17T23:28:59Z",
+  "size": 2760,
+  "sha256": "5ae26f608fa1c26b8f5ae59d41d47dcf67a9097834b87a4b3c446efcc1cb7e28",
+  "content_type": "application/atom+xml; charset=utf-8",
+  "last_modified": null
+}

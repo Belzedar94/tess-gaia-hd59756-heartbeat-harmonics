@@ -1,0 +1,16 @@
+{
+  "accessed": "2026-12-17T23:29:15Z",
+  "content_type": "application/json",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "q": "\"GSC 07109-03414\" OR \"HD  59756\" OR \"HIC  36459\" OR \"LS  469\" OR \"PPM 284028\" OR \"SAO 198058\" OR \"TD1 10323\" OR \"TYC 7109-3414-1\"",
+      "size": 25
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records"
+  },
+  "sha256": "877f207a6d89790c14dfb267c074ec718144e359926e9937e122de9b21759dd0",
+  "size": 587
+}

@@ -1,0 +1,54 @@
+{
+  "page": [
+    [
+      25065851,
+      "All The Stars: Transferring SDSS-V Stellar Parameters and Chemical Abundances to Gaia DR4 XP Spectra"
+    ],
+    [
+      25163236,
+      "A Hidden Eclipsing Binary Explains Gaia-BHOI-075's Black Hole"
+    ],
+    [
+      25297346,
+      "Five candidate pulsating hot stars with periods of 5 to 12 minutes in Gaia DR4"
+    ],
+    [
+      25291091,
+      "Gaia DR4 Deblends a Compact, OB-Anchored Open Cluster Candidate (Dano 1 / J0120.5+6323) from the Halo of UBC 1216 in Cassiopeia"
+    ],
+    [
+      25243981,
+      "Possible post-AGB binaries among the apparent black-hole and neutron-star companions of hot stars in Gaia DR4"
+    ],
+    [
+      25107125,
+      "One Black-Hole-Mass Companion Among 62,000 RV-Variable Stars: BG Gem, Recovered Blind"
+    ],
+    [
+      25017636,
+      "Cross-survey consistency screen of 4,828 TESS planet candidates, with a Gaia DR4 check of the 15 top-ranked hosts (AS-004)"
+    ],
+    [
+      24698956,
+      "Explainable AI for Gaia: Rapid Stellar Classification and Extinction Mapping"
+    ]
+  ],
+  "receipt": {
+    "accessed": "2026-12-17T23:26:58Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"Gaia DR4\" AND (\"OB\" OR \"hot stars\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "7de028accf752480d9a93d12abfecd8d1272ed48ec0efdce35253fcf50773b08",
+    "size": 66181
+  },
+  "total": 8
+}

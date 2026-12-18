@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;SELECT name,ra,dec,error_radius,count_rate_fb,detect_flag FROM swift2sxps WHERE 1=CONTAINS(POINT(&apos;ICRS&apos;,ra,dec),CIRCLE(&apos;ICRS&apos;,112.53100713,-32.34465593,0.03333333))</DESCRIPTION>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;meta.main" name="name">
+    <DESCRIPTION>IAU-Style Source Designation (2SXPS JHHMMSS.s+DDMM.m)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra;meta.main" precision="F5" name="ra">
+    <DESCRIPTION>Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec;meta.main" precision="F5" name="dec">
+    <DESCRIPTION>Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="stat.error;pos" precision="F5" name="error_radius">
+    <DESCRIPTION>90%-Confidence Radial Position Error</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="E3" name="count_rate_fb">
+    <DESCRIPTION>Total Band (0.3-10 keV) Count Rate</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code.qual;em.X-ray" name="detect_flag">
+    <DESCRIPTION>Best Detection Flag from All Detections of the Source (Bit Mask Flag)</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>

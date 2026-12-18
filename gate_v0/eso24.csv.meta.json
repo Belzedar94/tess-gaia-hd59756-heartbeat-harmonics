@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T23:21:26Z",
+  "content_type": "text/csv",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "SELECT target_name,s_ra,s_dec,t_min,t_max,instrument_name,obs_id,access_url,em_min,em_max,em_res_power FROM ivoa.ObsCore WHERE 1=CONTAINS(POINT('ICRS',s_ra,s_dec),CIRCLE('ICRS',112.53100713,-32.34465593,0.00416667)) AND dataproduct_type='spectrum'",
+      "REQUEST": "doQuery"
+    },
+    "url": "https://archive.eso.org/tap_obs/sync"
+  },
+  "sha256": "015440f683d692961c37eddd0cb3fc1419176a325035ec9855ede71ca577d920",
+  "size": 96
+}

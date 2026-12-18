@@ -1,0 +1,19 @@
+from stars import *
+def selected():
+ q=f"""SELECT {orbit} FROM gaiadr4.nss_two_body_orbit WHERE solution_type IN ('SB1','SB1ScanAngleK1','EclipsingSpectroSB1','AstroSpectroSB1') AND period BETWEEN 5 AND 480 AND eccentricity between 0.235 and 0.91 AND eccentricity>3.5*eccentricity_error AND semi_amplitude_primary*semi_amplitude_primary*semi_amplitude_primary*period>2200000 AND rv_n_good_obs_primary>=15 AND significance>=10.5 AND gof<5"""
+ t=noveto(dynam(df(tap('zz/nss',q,ESA,method='post'))))
+ t['prp']=t.period*(1-t.eccentricity)**1.5
+ print('total',len(t),'f>.3',(t.fm>.3).sum(),t.groupby('solution_type').size().to_dict())
+ t=t[(t.fm>.205)&(t.dfm<t.fm*.26)&(~t.vcc)&(~t.bh)&(t.prp<75)]
+ print('shortlisted',len(t))
+ a=byid(t,'zz/g')
+ t=props(t.merge(a))
+ t['TEV']=t.EV/(1-t.eccentricity)**3
+ t['L']=t.R/t.a/(1-t.eccentricity)
+ t['phase_precision']=np.hypot(t.t_periastron_error,2900*t.period_error/t.period)/t.prp
+ t['seen']=[(C/'dl'/f'{sid}_tfull.csv').exists() or (C/'dl'/f'{sid}_phot.csv').exists() for sid in t.source_id]
+ t.to_csv(C/'zz/master.csv',index=False)
+ print(t.groupby('var',dropna=False).size().to_dict())
+ display(t.nlargest(10,'fm'),'source_id period eccentricity prp fm TEV L c Mc co var dbl sb2 mp g vb seen')
+ return t
+if __name__=='__main__':selected()

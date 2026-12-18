@@ -1,0 +1,121 @@
+[
+  {
+    "id": "2407.14421",
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:31:23Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Mon, 24 Aug 2026 18:59:34 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/html/2407.14421v1"
+      },
+      "sha256": "52e9fc5fe08c84dd2b16529fb6d3928fe7a84097df2e31076816d2f53920fd54",
+      "size": 1002633
+    }
+  },
+  {
+    "id": "2506.14869",
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:31:21Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Mon, 24 Aug 2026 21:45:16 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/html/2506.14869v1"
+      },
+      "sha256": "b4ae450464a1ca614fb9d2eaf202e45a4d2faa10c4d7d94822fa0d47058cbd8b",
+      "size": 180857
+    }
+  },
+  {
+    "id": "2608.12474",
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:31:21Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Mon, 24 Aug 2026 19:27:05 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/html/2608.12474v1"
+      },
+      "sha256": "5a141b6287028e5210f78e42ee0eba90c4b8ca39f3ab617596c3d89805cd23c1",
+      "size": 405649
+    }
+  },
+  {
+    "id": "2612.09075",
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:25:10Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Tue, 08 Dec 2026 02:42:56 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/html/2612.09075v1"
+      },
+      "sha256": "16e8652181655a1f498f7521027362765918b3708f813ab3b1c57ea800106bb7",
+      "size": 354262
+    }
+  },
+  {
+    "id": "2612.09953",
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:25:12Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Tue, 08 Dec 2026 04:12:43 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/html/2612.09953v1"
+      },
+      "sha256": "ec91cf436e144e5e873abe57ae275866d5a6fff43f6719a6c21aeaed6d3017dc",
+      "size": 720836
+    }
+  },
+  {
+    "id": "2612.10109",
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:25:10Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Tue, 08 Dec 2026 04:30:24 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/html/2612.10109v1"
+      },
+      "sha256": "a483622e35a6a9ba1d559f2a337dae8a459f538961d8bb9e25de33318ce66907",
+      "size": 888018
+    }
+  },
+  {
+    "id": "2612.21534",
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:25:10Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Tue, 15 Dec 2026 04:55:15 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://arxiv.org/html/2612.21534v1"
+      },
+      "sha256": "cab314a9079f156e36c26340fbfc3c871a3ae73612cf614ab7d98e6dfced43fc",
+      "size": 343528
+    }
+  }
+]

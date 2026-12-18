@@ -1,0 +1,57 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T23:30:10 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T23:30:11	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F59B%2Fcatalog&-c=112.531007+-32.344656&-c.rs=25&-out.max=12&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=112.531007-32.344656,rs=25.	
+#Constraint -out.all=1
+
+#RESOURCE=yCat_2059
+#Name: II/59B
+#Title: Catalogue of stellar UV fluxes (TD1) (Thompson+ 1978)
+#INFO	ivoid=ivo://cds.vizier/ii/59b	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/59b	    IVOID of underlying data collection
+#INFO	creator=Thompson G.I.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/59B	    Dataset landing page
+#INFO	publication_date=2017-12-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1950:	eq_FK4 B1950
+#Table	II_59B_catalog:
+#Name: II/59B/catalog
+#Title: The Catalog of Stellar UV Fluxes
+#Column	_r	(F4.1)	Distance from center (112.0532-32.2390)[FK4/B1950]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TD1	(I5)	[1/31215]+ Catalog running number	[ucd=meta.id;meta.main]
+#Column	n_TD1	(I1)	[0/1] '1' if source in UVBS Catalog (Jamar et al. 1976, Cat. III/39)	[ucd=meta.note]
+#Column	HD	(I6)	[1/359083]? Henry Draper Catalog number	[ucd=meta.id]
+#Column	DM	(A10)	Durchmusterung (BD/CD/CPD) designation, as CCsZZNNNNN (catalog, sign, zone number)	[ucd=meta.id]
+#Column	S2/68	(I6)	[1/58012] S2/68 Catalog Number	[ucd=meta.id]
+#Column	Vmag	(F4.1)	? Visual magnitude	[ucd=phot.mag;em.opt.V]
+#Column	SpT	(A3)	Spectral type	[ucd=src.spType]
+#Column	RArad	(F8.4)	Right ascension, 1950.0, in radians	[ucd=pos.eq.ra;meta.main]
+#Column	DErad	(F8.4)	Declination, 1950.0, in radians	[ucd=pos.eq.dec;meta.main]
+#Column	F2740	(E10.3)	? Flux in 274nm band (see Exp)	[ucd=phot.flux;em.UV.200-300nm]
+#Column	e_F2740	(E10.3)	? Standard error for F2740 (see Exp)	[ucd=stat.error]
+#Column	F2365	(E10.3)	? Flux in 236.5nm band (see Exp)	[ucd=phot.flux;em.UV.200-300nm]
+#Column	e_F2365	(E10.3)	? Standard error for F2365 (see Exp) (1)	[ucd=stat.error]
+#Column	F1965	(E10.3)	? Flux in 196.5nm band (see Exp)	[ucd=phot.flux;em.UV.100-200nm]
+#Column	e_F1965	(E10.3)	? Standard error for F1965 (see Exp) (1)	[ucd=stat.error]
+#Column	F1565	(E10.3)	? Flux in 156.5nm band (see Exp)	[ucd=phot.flux;em.UV.100-200nm]
+#Column	e_F1565	(E10.3)	? Standard error for F1565 (see Exp)	[ucd=stat.error]
+#Column	Exp	(I4)	10-base exponent for all Fluxes (in original file only; the factor has been taken into account in the VizieR table)	[ucd=arith.factor]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref]
+#Column	_RA.icrs	(F8.4)	Right ascension (ICRS) (computed by VizieR, not part of the original data)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F8.4)	Declination (ICRS) (computed by VizieR, not part of the original data)	[ucd=pos.eq.dec]
+_r	recno	TD1	n_TD1	HD	DM	S2/68	Vmag	SpT	RArad	DErad	F2740	e_F2740	F2365	e_F2365	F1965	e_F1965	F1565	e_F1565	Exp	Simbad	_RA.icrs	_DE.icrs
+arcsec	 	 	 	 	 	 	mag	 	deg	deg	cW/m2/nm	cW/m2/nm	cW/m2/nm	cW/m2/nm	cW/m2/nm	cW/m2/nm	cW/m2/nm	cW/m2/nm	 	 	deg	deg
+----	--------	-----	-	------	----------	------	----	---	--------	--------	----------	----------	----------	----------	----------	----------	----------	----------	----	------	--------	--------
+ 0.7	   10323	10323	0	 59756	CD-32 4081	 20188	 8.9	B5 	112.0531	-32.2392	 3.440E-12	 9.000E-14	 5.010E-12	 2.400E-13	 7.190E-12	 3.600E-13	 1.004E-11	 2.300E-13	 -12	Simbad	112.5308	-32.3448
+

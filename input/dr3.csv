@@ -1,0 +1,2 @@
+source_id,ra,dec,phot_g_mean_mag,parallax,parallax_error,pmra,pmdec,ruwe,astrometric_excess_noise,vbroad,radial_velocity,radial_velocity_error,teff_gspphot,logg_gspphot,ag_gspphot
+5592935107537583488,112.53100837293087,-32.34465726190911,8.916445,0.19619491051989948,0.021620922,-2.483665763032535,3.378678878453474,0.97791654,0.21417414,,,,22450.172,3.4864,0.6517

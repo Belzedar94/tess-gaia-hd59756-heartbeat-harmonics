@@ -1,0 +1,16 @@
+{
+  "accessed": "2026-12-17T23:29:16Z",
+  "content_type": "application/json",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "q": "\"uvby98 100059756\" OR \"Gaia DR1 5592935103232857856\" OR \"UCAC4 289-022218\" OR \"GEN# +1.00059756\" OR \"Gaia DR2 5592935107537583488\" OR \"ALS 469\" OR \"CD-32 4081\" OR \"CPC 17 3398\"",
+      "size": 25
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records"
+  },
+  "sha256": "d44cb8066c535db3a77df8c53ff7c17f215b8096b4f1ab69a372e05d07195843",
+  "size": 638
+}

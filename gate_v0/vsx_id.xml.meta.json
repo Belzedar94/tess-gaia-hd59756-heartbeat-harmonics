@@ -1,0 +1,16 @@
+{
+  "accessed": "2026-12-17T23:39:42Z",
+  "content_type": "text/xml; charset=utf-8",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "ident": "HD 59756",
+      "view": "api.object"
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://www.aavso.org/vsx/index.php"
+  },
+  "sha256": "d50ea35f4174acd3240757d70ae7dde81a25dd1ac37ee584add822c0ff16695b",
+  "size": 52
+}

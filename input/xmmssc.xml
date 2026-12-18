@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;SELECT name,ra,dec,error_radius,ep_flux,ep_flux_error FROM xmmssc WHERE 1=CONTAINS(POINT(&apos;ICRS&apos;,ra,dec),CIRCLE(&apos;ICRS&apos;,112.53100713,-32.34465593,0.03333333))</DESCRIPTION>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;meta.main" name="name">
+    <DESCRIPTION>Source Designation (IAU)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra;meta.main" precision="F6" name="ra">
+    <DESCRIPTION>Corrected Right Ascension of the Source</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec;meta.main" precision="F6" name="dec">
+    <DESCRIPTION>Corrected Declination of the Source</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos;stat.mean" precision="F5" name="error_radius">
+    <DESCRIPTION>Positional Uncertainty (arcsec)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/cm^2/s" datatype="double" ucd="phot.flux;em.X-ray.soft" precision="E6" name="ep_flux">
+    <DESCRIPTION>EPIC Total Band Flux (erg/cm^2/s)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/cm^2/s" datatype="double" ucd="phot.flux;em.X-ray.soft" precision="E6" name="ep_flux_error">
+    <DESCRIPTION>Uncertainty in EPIC Total Band Flux (erg/cm^2/s)</DESCRIPTION>
+   </FIELD>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>

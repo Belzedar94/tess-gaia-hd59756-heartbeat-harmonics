@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T23:26:33Z",
+  "content_type": "text/csv; header=present",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "select targetid,mean_fiber_ra as ra,mean_fiber_dec as dec,z,zerr,zwarn,deltachi2,spectype from desi_dr1.zpix where mean_fiber_ra between 112.52443130607882 and 112.53758296078063 and mean_fiber_dec between -32.35021148695768 and -32.33910037584658",
+      "REQUEST": "doQuery"
+    },
+    "url": "https://datalab.noirlab.edu/tap/sync"
+  },
+  "sha256": "d9933df0f66a79fbc9bdd669a7ce65fa571de7551a1a18b4e4aee952898dbdc3",
+  "size": 48
+}

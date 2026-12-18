@@ -1,0 +1,13 @@
+{
+  "accessed": "2026-12-17T23:27:10Z",
+  "content_type": "text/plain; charset=utf-8",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": null,
+    "url": "https://skydex.org/hunts.txt?id=ellipsoidal-compact-companions"
+  },
+  "sha256": "9cae8ed134170547855d0d281e397fe5cc19f650279284e14958050dd65cbe4c",
+  "size": 5696
+}

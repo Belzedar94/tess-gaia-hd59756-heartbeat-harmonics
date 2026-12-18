@@ -1,0 +1,13 @@
+{
+  "accessed": "2026-12-17T23:21:26Z",
+  "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records/25134781/files/OEJV_A1_14_DR4_CATALOG_v2.csv/content"
+  },
+  "sha256": "891696f482a1cbdc85e2b88637a75bd954f04e1ae3ce1796d0bf45612bbebc36",
+  "size": 8514
+}

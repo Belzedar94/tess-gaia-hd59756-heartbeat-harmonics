@@ -1,0 +1,290 @@
+[
+  {
+    "date": "2026-12-02",
+    "hits": [],
+    "nchars": 5860,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:16Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-02"
+      },
+      "sha256": "75e869f9b3fe50fa63a922b68a9444cd998d4dcaeedfd1e4eba609dfbe61cb49",
+      "size": 157820
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "hits": [],
+    "nchars": 7055,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:16Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-03"
+      },
+      "sha256": "c36b09216013534e542a0156191a13a2f5acf72a2ad5a356f14671c58907b37f",
+      "size": 168498
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "hits": [],
+    "nchars": 3045,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:18Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-04"
+      },
+      "sha256": "21f4b58a21d6f51c3c8a95cc8ed2cda22ceaf6ca1f6161396e2637736fce43fe",
+      "size": 124951
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "hits": [],
+    "nchars": 5302,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:18Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-05"
+      },
+      "sha256": "a2318e990cfb5d45736d6d3618f623963d0c1fb9ffabf1edc902b5431bb2a280",
+      "size": 147080
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "hits": [],
+    "nchars": 6932,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:19Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-06"
+      },
+      "sha256": "a46c02e781ec08730811795a78b71d046f8dc06b624850ec6bcbb6834dba1666",
+      "size": 161372
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "hits": [],
+    "nchars": 7073,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:19Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-07"
+      },
+      "sha256": "8bdb800d57e28d06aa4eae09bec910b128e4ec11c70b7c2b69e5a66f5a5560cf",
+      "size": 164215
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "hits": [],
+    "nchars": 9886,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:21Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-08"
+      },
+      "sha256": "1e03b88c56bf9bfd26aa403699a3037f71da0511710ad329ebbf86dd36452097",
+      "size": 201337
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "hits": [],
+    "nchars": 15768,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:21Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-09"
+      },
+      "sha256": "85131986323c95b7f968699dabf1e29f65c4e3ab85029eba9e1d87984c90f39d",
+      "size": 301088
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "hits": [],
+    "nchars": 43799,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:23Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-10"
+      },
+      "sha256": "51e740f07cea0713ba7cfbcbcc957be5f6085d1acade40f160470dcf726852f6",
+      "size": 723489
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "hits": [],
+    "nchars": 69150,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:23Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-11"
+      },
+      "sha256": "dc0f203eadd6363da07a826ef005587f1686b9d992aeb3597187d4b6adad7ad2",
+      "size": 899211
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "hits": [],
+    "nchars": 76340,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:26Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-12"
+      },
+      "sha256": "dd5abd27f2a19a2acf78f6f75d52ca7b95a21bf994fe75ec61f399ea73793951",
+      "size": 990606
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "hits": [],
+    "nchars": 96306,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:26Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-13"
+      },
+      "sha256": "7a7c3b0b3a19954e1b628c74b336cf7912c7f40f3bb4405e03d340082285663d",
+      "size": 1073603
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "hits": [],
+    "nchars": 54892,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:29Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-14"
+      },
+      "sha256": "e40cb25f7f26204897542bd74c96c023327223fb5dfb7679b00a65f11aebcb65",
+      "size": 670402
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "hits": [],
+    "nchars": 61247,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:30Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-15"
+      },
+      "sha256": "cafd1d060a33f931feec96b02e5c3204bb9eb628a0a0d03119f92ae96e08816f",
+      "size": 761646
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "hits": [],
+    "nchars": 52037,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:32Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-16"
+      },
+      "sha256": "ec1131af4db8b24f7e995183245676979c0639813de862d74a710be155418f42",
+      "size": 573940
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "hits": [],
+    "nchars": 28888,
+    "receipt": {
+      "accessed": "2026-12-17T17:27:32Z",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://first-light.news/archive/2026-12-17"
+      },
+      "sha256": "989b28e0691ea5d9504babaff2456d3b0935abc19fa400df216ece8bf4142c1b",
+      "size": 321950
+    }
+  }
+]

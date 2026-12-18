@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;SELECT name,ra,dec,error_radius,b1_flux,b1_flux_error,b0_detect_likelihood,source_extent FROM erass1main WHERE 1=CONTAINS(POINT(&apos;ICRS&apos;,ra,dec),CIRCLE(&apos;ICRS&apos;,112.53100713,-32.34465593,0.03333333))</DESCRIPTION>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;meta.main" name="name">
+    <DESCRIPTION>Official IAU Source Designation (1eRASS JHHMMSS.s+DDMMSS)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra;meta.main" precision="F6" name="ra">
+    <DESCRIPTION>Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec;meta.main" precision="F6" name="dec">
+    <DESCRIPTION>Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos" precision="F8" name="error_radius">
+    <DESCRIPTION>1-Sigma Positional Uncertainty (POS_ERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.soft" precision="E9" name="b1_flux">
+    <DESCRIPTION>Source Flux in 0.2-2.3keV Band (ML_FLUX_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="b1_flux_error">
+    <DESCRIPTION>1-Sigma Combined Error on Flux in 0.2-2.3keV Band (ML_FLUX_ERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F7" name="b0_detect_likelihood" width="15">
+    <DESCRIPTION>Detection Likelihood in 0.2-2.3keV Band (DET_LIKE_0)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="phys.angSize" precision="F7" name="source_extent" width="10">
+    <DESCRIPTION>Source Extent Parameter (EXT)</DESCRIPTION>
+   </FIELD>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>

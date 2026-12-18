@@ -1,0 +1,13 @@
+{
+  "accessed": "2026-12-17T23:21:28Z",
+  "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records/15492075/files/PPM_AFstars_NewVar_R5.csv/content"
+  },
+  "sha256": "d1c9f596aad0de50a9c3f7f6af28b2a67d9b58481c04c70243d46f03f598331f",
+  "size": 8928257
+}

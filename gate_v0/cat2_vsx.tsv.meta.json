@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T23:37:33Z",
+  "content_type": "text/tab-separated-values",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "-c": "112.5310 -32.3447",
+      "-c.rs": "25",
+      "-out.all": "1",
+      "-out.max": "15",
+      "-source": "B/vsx/vsx"
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+  },
+  "sha256": "61404fc9a845850bd3ac02bbfa4cd6a9d91ccdd19382de94ecb3f8258b2c961c",
+  "size": 1327
+}

@@ -1,0 +1,66 @@
+{
+  "page": [
+    [
+      24873199,
+      "Data and code for \"TIC 398268505: An Eccentric M-dwarf Eclipsing Binary in a Gaia DR4 Triple\""
+    ],
+    [
+      573003,
+      "Constraining Exoplanetary Physical and Orbital Parameters with TAR-Fit"
+    ],
+    [
+      25299610,
+      "Seven Uncatalogued Short-Period (P = 5.90-11.03 d) Bright ESA Gaia DR3 RVS SB1 × NASA TESS Tidal-Circularization and Periastron-Eclipse Benchmark Binaries (Wave 3)"
+    ],
+    [
+      25299020,
+      "Six Uncatalogued Bright ESA Gaia DR3 RVS SB1 Dual-Eclipse Benchmark Binaries and a 36-Sector Northern CVZ System in NASA TESS Photometry (Wave 2)"
+    ],
+    [
+      25298237,
+      "Six Uncatalogued Bright Eccentric ESA Gaia DR3 RVS SB1 Dual-Eclipse Benchmark Binaries and a 2.95-Arcsecond Co-Moving Physical Triple in NASA TESS Photometry"
+    ],
+    [
+      25294672,
+      "Six Uncatalogued Bright ESA Gaia DR3 AstroSpectroSB1 Eclipsing Systems and a Nodally Precessing Appearing-and-Disappearing 3D Triple in NASA TESS Photometry (Wave 4)"
+    ],
+    [
+      25212285,
+      "Apsidal motion in the eccentric eclipsing binary TIC 16728252: code and measurements"
+    ],
+    [
+      25171139,
+      "Light curves and ephemerides for 17 eclipsing binaries found in Gaia DR4 epoch photometry and confirmed with TESS"
+    ],
+    [
+      25013090,
+      "Four eclipsing binaries with changing eclipse depths from Gaia DR4 and ground-based surveys: photometry, fits, tables and code"
+    ],
+    [
+      21919189,
+      "Stellar tidal systematics in apsidal-motion searches for circumbinary planets: CH Ind and SW CMa \u2014 data and code"
+    ],
+    [
+      21282016,
+      "INVESTIGATION OF OVERLOOKED ECCENTRIC ECLIPSING BINARY WITH RAPID APSIDAL MOTION BASED ON TESS DATA"
+    ]
+  ],
+  "receipt": {
+    "accessed": "2026-12-17T23:20:58Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"apsidal motion\" AND \"TESS\"",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "8cea0f770b0e7b0d56c7c46414b3eef27d6244f781c5ce3b2d9cdab86752b79f",
+    "size": 81247
+  },
+  "total": 11
+}

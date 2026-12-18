@@ -1,0 +1,16 @@
+{
+  "accessed": "2026-12-17T23:29:15Z",
+  "content_type": "application/json",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "q": "\"TIC 112728215\" OR \"HIP 36459\" OR \"Gaia DR3 5592935107537583488\" OR \"2MASS J07300744-3220408\" OR \"ALS   469\" OR \"CD-32  4081\" OR \"CPC 17  3398\" OR \"CPD-32  1508\"",
+      "size": 25
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records"
+  },
+  "sha256": "ad03c09bb0c2d778e7b319f70458ff10848481e5e5839370982df2c58220c679",
+  "size": 619
+}

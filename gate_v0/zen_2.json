@@ -1,0 +1,122 @@
+{
+  "page": [
+    [
+      25331237,
+      "Three-Dimensional Architectures of Hierarchical Triple Stars from Gaia DR4 Epoch Astrometry, Radial Velocities, and Multi-Observatory Eclipse Photometry"
+    ],
+    [
+      25330428,
+      "Pre-Event Coupled Three-Body Eclipse Timing and Depth Forecast for TIC 202043675 (Cycles 103\u2013115, 2026\u20132027)"
+    ],
+    [
+      25320279,
+      "Multi-Sector TESS Eclipse Measurements and Ephemerides for 123 Gaia DR4 Sources with SB1 Solutions (OEJV Sequel Manuscript, Data Tables, and Reproduction Archive)"
+    ],
+    [
+      25134781,
+      "Gaia DR4 Cross-Matching, Epoch-Data Confirmation, and Period-Alias Resolution for Fourteen TESS Eclipsing-Binary Candidates (OEJV No. 284 \u2014 v2 Data & Source Archive)"
+    ],
+    [
+      25115951,
+      "Companion masses of GALAH DR4 [Ba/Fe] >= +1 dwarfs and subgiants with Gaia DR4 astrometric orbits: a matched-control comparison"
+    ],
+    [
+      25112916,
+      "Full-Sky NASA TESS Validation and 10-Year Joint Ephemerides for Ten New ESA Gaia DR4 Transiting Giant Planet Candidates"
+    ],
+    [
+      24992306,
+      "Gaia DR4 5222132267128185472: A 54.4-Day Compact-Object Candidate Binary Investigated with Four Space Telescopes"
+    ],
+    [
+      24988002,
+      "Gaia DR4 epoch radial velocities at TESS ephemerides (addendum II): TOI-7891.01 has a companion at or above the hydrogen-burning boundary"
+    ],
+    [
+      24974694,
+      "Gaia DR4 epoch radial velocities at TESS ephemerides (addendum): 6 further TOI planet candidates with RV signals at the TOI period"
+    ],
+    [
+      24969301,
+      "Gaia DR4 epoch radial velocities at TESS ephemerides: 26 TOI planet candidates with stellar or substellar-mass RV companions, including two at or below the hydrogen-burning limit"
+    ],
+    [
+      24873199,
+      "Data and code for \"TIC 398268505: An Eccentric M-dwarf Eclipsing Binary in a Gaia DR4 Triple\""
+    ],
+    [
+      24851461,
+      "V0349 Cas (Gaia DR4 2008809775475447808): Offline-Reproducible Data, Verification Code, and Preprint"
+    ],
+    [
+      24851371,
+      "Data and code for \"CNS5 #181 (WT 1109): A 24.7 pc, 28.2 hr M-Dwarf--White Dwarf Binary in Gaia DR4\""
+    ],
+    [
+      25361939,
+      "Research note: Gaia DR4 4467948929215645056 - poorly fitting Gaia orbit; heavy unseen companion not supported yet"
+    ],
+    [
+      25361931,
+      "Research note: Gaia DR4 1511956207637304064 - eccentric orbit around an evolved star; companion could be an ordinary star"
+    ],
+    [
+      25361932,
+      "Research note: Gaia DR4 3245232350617322112 - moderately significant Gaia orbit implies a heavy unseen companion; orbit not yet secure"
+    ],
+    [
+      25361907,
+      "Research note: Gaia DR4 2092824730262458496 - Sun-like star with an unseen 1.5 solar-mass companion, nature open"
+    ],
+    [
+      25361894,
+      "Research note: TYC 7902-1506-1 - massive dark companion ruled out by its flat velocities"
+    ],
+    [
+      25361869,
+      "Research note: Gaia DR4 1794416071886883328 - red dwarf with a moderately significant 2.5-year orbit, companion nature open"
+    ],
+    [
+      25361853,
+      "Research note: Gaia DR4 6315509680873667328 - faint red dwarf, moderately significant long orbit, companion nature open"
+    ],
+    [
+      25361851,
+      "Research note: TYC 3294-956-1 - companion of about 1.3 solar masses in an eccentric orbit; could be ordinary stars"
+    ],
+    [
+      25361809,
+      "Research note: Gaia DR4 6146157200543862528 - moderately significant eccentric orbit, companion mass and nature open"
+    ],
+    [
+      25361571,
+      "Research note: Gaia DR4 4304500134853406592 - possible 1.5-solar-mass unseen companion on a very eccentric orbit, unverified"
+    ],
+    [
+      25361513,
+      "Research note: Gaia DR4 465093354131112960 - unseen companion of about 1.3 solar masses, nature still open"
+    ],
+    [
+      25361472,
+      "Research note: Gaia DR4 1581117310088807552 - unseen companion near 1.4 solar masses, but few velocity points disagree; unresolved"
+    ]
+  ],
+  "receipt": {
+    "accessed": "2026-12-17T23:21:00Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"Gaia DR4\" AND (\"eccentric\" OR \"SB1\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "c92f63047fd588f324bca1273863baa2ce20b5a923ccc2f1932abe6ff4b58ff6",
+    "size": 230607
+  },
+  "total": 131
+}

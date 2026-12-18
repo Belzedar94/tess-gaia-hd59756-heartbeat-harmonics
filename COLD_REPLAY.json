@@ -1,0 +1,68 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "outputs_identical": true,
+  "packages": {
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 9.15,
+      "inputs_sha256": "addf35a31e70ce5daa7edf757edcee56c41bcab9eb73626036d4ed20652ebc0d",
+      "output_sha256": {
+        "replay/change.json": "9a1542fe075a5de879e44c639996a07d578df49803515ebc975bb671d6d08d2a",
+        "replay/contrast.png": "e312cf2db74ebaebf79b9165f17a14db23ff24e4b98febdb86d3b0771f621030",
+        "replay/curves.csv": "29840789e4469c3ad9ca8c421db731c733392363549a9de6839c997d535c8359",
+        "replay/harmonics.csv": "36d767ef020b5014835e3626a4fa752e7bf4b30575dbe554fd7027cee773856e",
+        "replay/harmonics.png": "e1ed3738b6dbc12c6f84816d97e8ef8488897367c69f5d4806884fdb8c169ee7",
+        "replay/light_control.csv": "7bd2dbe910bca041dc5ea557c1ef2ee8799c86f018c6ebb880b0f7a37f059149",
+        "replay/pixel_response.csv": "1596f07b0500eb5cf9242a28ad70a01aa05a2b8c0a6126421433c847b4b912f3",
+        "replay/pulse.png": "237fae44427edfd24a95a06a4584d5b30d7f83f3e3dc742d35d66b4d56dc5ca3",
+        "replay/result.json": "340a31e8be9f6e0cc52c0c641acdea694ea842cb2330c1ae27c3222cfddf76c3",
+        "replay/rivals.csv": "f1a28045bdca65406ef929bf3dcd0ea0944b347c504ec114f1b6fa0f7e5981ed",
+        "replay/spectra.csv": "46847c4730771fa52a3d29ed5f47deec33a99211c22b7c5aab97e2899ab15674",
+        "replay/velocities.csv": "121d0edfd1d4241086688d0939d78e53fc9507375d445007902774f0797ef401"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "HD 59756 | f 0.55391, profile 0.52495 | joint P 6.97700166 | 11.80 solar conditional | injection min 5.04 | null 0/499",
+      "tag": "a",
+      "utc": "2026-12-17T23:42:39Z",
+      "verifier_sha256": "125899b5daed1b37577ca3a8dec251d134b1712075d0cab3a3909d2891f065bc"
+    },
+    {
+      "elapsed": 9.054,
+      "inputs_sha256": "addf35a31e70ce5daa7edf757edcee56c41bcab9eb73626036d4ed20652ebc0d",
+      "output_sha256": {
+        "replay/change.json": "9a1542fe075a5de879e44c639996a07d578df49803515ebc975bb671d6d08d2a",
+        "replay/contrast.png": "e312cf2db74ebaebf79b9165f17a14db23ff24e4b98febdb86d3b0771f621030",
+        "replay/curves.csv": "29840789e4469c3ad9ca8c421db731c733392363549a9de6839c997d535c8359",
+        "replay/harmonics.csv": "36d767ef020b5014835e3626a4fa752e7bf4b30575dbe554fd7027cee773856e",
+        "replay/harmonics.png": "e1ed3738b6dbc12c6f84816d97e8ef8488897367c69f5d4806884fdb8c169ee7",
+        "replay/light_control.csv": "7bd2dbe910bca041dc5ea557c1ef2ee8799c86f018c6ebb880b0f7a37f059149",
+        "replay/pixel_response.csv": "1596f07b0500eb5cf9242a28ad70a01aa05a2b8c0a6126421433c847b4b912f3",
+        "replay/pulse.png": "237fae44427edfd24a95a06a4584d5b30d7f83f3e3dc742d35d66b4d56dc5ca3",
+        "replay/result.json": "340a31e8be9f6e0cc52c0c641acdea694ea842cb2330c1ae27c3222cfddf76c3",
+        "replay/rivals.csv": "f1a28045bdca65406ef929bf3dcd0ea0944b347c504ec114f1b6fa0f7e5981ed",
+        "replay/spectra.csv": "46847c4730771fa52a3d29ed5f47deec33a99211c22b7c5aab97e2899ab15674",
+        "replay/velocities.csv": "121d0edfd1d4241086688d0939d78e53fc9507375d445007902774f0797ef401"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "HD 59756 | f 0.55391, profile 0.52495 | joint P 6.97700166 | 11.80 solar conditional | injection min 5.04 | null 0/499",
+      "tag": "b",
+      "utc": "2026-12-17T23:42:48Z",
+      "verifier_sha256": "125899b5daed1b37577ca3a8dec251d134b1712075d0cab3a3909d2891f065bc"
+    }
+  ],
+  "start": "2026-12-17T23:42:29Z"
+}

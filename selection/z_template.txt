@@ -1,0 +1,16 @@
+from stars import *
+from epoch import multi
+q="""SELECT TOP 150 source_id,ra,dec,phot_g_mean_mag as g,teff,logg,ag,bp_rp as c,parallax,vbroad as vb,vbroad_error as eb,rvs_spec_sig_to_noise as snr,ruwe,rv_nb_transits as nrv
+ FROM gaiadr4.gaia_source WHERE phot_g_mean_mag<9.0 AND teff BETWEEN 21500 AND 31000 AND logg between 3.65 and 4.5 AND ruwe<1.3 AND rvs_spec_sig_to_noise>100 and vbroad between 55 and 340 and ipd_frac_multi_peak=0 and parallax>0.28 AND fraction_double_lined<0.08"""
+def bench():
+ p=tap('zz/btemplate',q,ESA,method='post',timeout=70)
+ a=df(p)
+ a['Mg']=a.g+5*np.log10(a.parallax)-10-a.ag
+ print('B templates',len(a),a.nlargest(3,'snr').round(2).to_string(index=False))
+ b=a[a.Mg.between(-3.9,-1.7)&(a.nrv>=12)].copy()
+ b['dist']=abs(b.teff-25400)/3200+abs(b.logg-4.05)/.55+abs(b.Mg+2.9)/1.4+170/b.snr
+ picks=pd.concat([b[b.vb.between(lo,hi)].nsmallest(2,'dist') for lo,hi in [(55,114),(115,179),(180,249),(250,341)]])
+ picks.to_csv(W/'z_templates.csv',index=False)
+ print(picks[['source_id','Mg','teff','logg','snr','vb']].round(2).to_string(index=False))
+ if len(picks):multi(list(picks.source_id),['spec'],'zbtemp',1)
+if __name__=='__main__':bench()

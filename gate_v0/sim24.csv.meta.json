@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T23:21:09Z",
+  "content_type": "text/csv;charset=UTF-8",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "Select main_id,sp_type,otype,plx_value,rvz_radvel from basic where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',112.53100713,-32.34465593,0.00083333))",
+      "REQUEST": "doQuery"
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+  },
+  "sha256": "698c48c7060ddf88fcb057a590e65638a0314e63d9653f23c7a3a757a5d86556",
+  "size": 74
+}

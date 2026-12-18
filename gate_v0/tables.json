@@ -1,0 +1,98 @@
+[
+  {
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:21:28Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/15492075/files/PPM_AFstars_NewVar_R5.csv/content"
+      },
+      "sha256": "d1c9f596aad0de50a9c3f7f6af28b2a67d9b58481c04c70243d46f03f598331f",
+      "size": 8928257
+    }
+  },
+  {
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:21:26Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/24842129/files/objects.csv/content"
+      },
+      "sha256": "dbc08a7144529bb3a4b5ae7ebd4c97170631c2bea0f7695a132f3bf94d9390fe",
+      "size": 15624
+    }
+  },
+  {
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:21:26Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/24985622/files/keeps.csv/content"
+      },
+      "sha256": "1ca8f7695176d29d7f1a3e978da25eb6c428ddf18dd4ddb9c526cd8deb418839",
+      "size": 114234
+    }
+  },
+  {
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:21:25Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25091874/files/table.csv/content"
+      },
+      "sha256": "f31453c8b09b63a18ae61c89b262a387b658d70743da2adfb9f39a7ebeabc12e",
+      "size": 30881
+    }
+  },
+  {
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:21:26Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25134781/files/OEJV_A1_14_DR4_CATALOG_v2.csv/content"
+      },
+      "sha256": "891696f482a1cbdc85e2b88637a75bd954f04e1ae3ce1796d0bf45612bbebc36",
+      "size": 8514
+    }
+  },
+  {
+    "literal_matches": [],
+    "receipt": {
+      "accessed": "2026-12-17T23:21:25Z",
+      "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://zenodo.org/api/records/25139782/files/table.csv/content"
+      },
+      "sha256": "e10b6a516d5830fccbbb07c602a8c47d09b28c763d1dad460c1b10346fbf48ff",
+      "size": 4014
+    }
+  }
+]

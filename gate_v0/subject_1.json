@@ -1,0 +1,122 @@
+{
+  "page": [
+    [
+      25307550,
+      "V2874 Cyg is a hierarchical triple: a Gaia DR4 astrometric orbit and a light-travel-time signal seen in Gaia-free TESS and WISE eclipse times"
+    ],
+    [
+      25122768,
+      "Companion candidates without official orbits in Gaia DR4 epoch astrometry: vetted candidate table, follow-up targets and code"
+    ],
+    [
+      25108288,
+      "Data and reproduction code for \"Gaia DR4 5256805503783961472: A Candidate Lower-Mass-Gap Black Hole Orbiting a Reddened K Giant\""
+    ],
+    [
+      24892993,
+      "Gaia DR4 3723361785181985280: A 647.7-Day Binary Hosting a 1.68 Solar-Mass Dark Companion Candidate"
+    ],
+    [
+      24881307,
+      "Replication Data and Code for: Astrometric-Spectroscopic Audits of Gaia DR4 Black Hole Candidates, an Archive Classification Discrepancy, and an Inclination-Controlled TESS Census of Low-Flux-Ratio Eclipsing Binaries"
+    ],
+    [
+      24851461,
+      "V0349 Cas (Gaia DR4 2008809775475447808): Offline-Reproducible Data, Verification Code, and Preprint"
+    ],
+    [
+      24829397,
+      "[? (?→|⇄?) ⇄] ΔC! ⇄ ΔM ⇄ ΔL \u2014 Vortex-Driven Emergence from a Super-Infinite Chaos Substrate at a Gödelian Boundary, through Matryoshka Filtering, de Moivre Snap-Ins, and Kakeya-Inspired Geometric Constraints"
+    ],
+    [
+      24812906,
+      "Gaia DR4 3798169910636154368: data and code for a candidate 1.4 solar-mass dark companion (RNAAS note)"
+    ],
+    [
+      24807017,
+      "Data and code for \"SDSS J103912.92+173913.4: A Gaia DR4 Edge-On 719 Day White Dwarf-Dark Remnant Binary Candidate\""
+    ],
+    [
+      23301005,
+      "IMBH 15727 Msun Fixed Point 0.0000% - Gaia DR3 1000 Stars sigma_pm 1.993 mas/yr + MAST 33820 Obs (5647 HST + 216 JWST) - 255σ DR3 / 1147σ DR4 - Endorsement Colab Conceptual design by Author; mathematical formalization assisted by Meta AI."
+    ],
+    [
+      21158334,
+      "The Gala Revolution - How to weigh a black hole with Gaia astrometry in gravitational microlensing events"
+    ],
+    [
+      25361959,
+      "Research note: Gaia DR4 4373465352415301632 (Gaia BH1) - Gaia DR4 recovers the 185-day orbit and its heavy unseen companion"
+    ],
+    [
+      25361956,
+      "Research note: Gaia DR4 6905816175086865792 (Gaia BH26) - unseen companion of about 8-9 solar masses survives our checks"
+    ],
+    [
+      25361946,
+      "Research note: Gaia DR4 3439209944337107584 - poorly fitting Gaia orbit; the heavy unseen companion it implies is not supported"
+    ],
+    [
+      25361408,
+      "Research note: Gaia DR4 3108947914418475136 - bright giant's companion is most simply an ordinary hot star, not a black hole"
+    ],
+    [
+      25361376,
+      "Research note: Gaia DR4 65932871892708480 - claimed mass-gap black hole; the Gaia orbit does not hold up"
+    ],
+    [
+      25361368,
+      "Research note: Gaia DR4 3529448096281322368 - faint red dwarf with an unseen companion of roughly 1 to 3 solar masses"
+    ],
+    [
+      25361326,
+      "Research note: TYC 186-50-1 - unseen companion of about 1.35-1.4 solar masses; white dwarf or neutron star"
+    ],
+    [
+      25361254,
+      "Research note: Gaia DR4 5942850628684353280 - giant with a roughly 1.6 solar mass companion; black hole unlikely, nature open"
+    ],
+    [
+      25361259,
+      "Research note: TYC 3912-1690-1 - two-solar-mass companion that a hidden pair of ordinary stars can explain"
+    ],
+    [
+      25361285,
+      "Research note: Gaia DR4 5352553415867771392 - distant giant's heavy companion rests on only seven velocities; nature open"
+    ],
+    [
+      25361282,
+      "Research note: Gaia DR4 6754243652476069888 - giant with an unseen companion near 2 solar masses; ordinary-star pair not excluded"
+    ],
+    [
+      25361250,
+      "Research note: Gaia DR4 202210118314846976 - heavy companion of a distant giant, probably an ordinary star; black hole unlikely"
+    ],
+    [
+      25361234,
+      "Research note: Gaia DR4 4259486094473972864 - companion of about 2 solar masses, ordinary stars not excluded"
+    ],
+    [
+      25361205,
+      "Research note: Gaia DR4 487348530330183040 - giant with a long-period companion; no black hole needed"
+    ]
+  ],
+  "receipt": {
+    "accessed": "2026-12-17T23:26:58Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"Gaia DR4\" AND (\"black hole\" OR \"dormant\")",
+        "size": 25,
+        "sort": "mostrecent"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "fbb94d3dda1a88eb7ba6f285aad8dbcc90566fd3e7a46adc3e9b5a7dbf4a7515",
+    "size": 321952
+  },
+  "total": 214
+}

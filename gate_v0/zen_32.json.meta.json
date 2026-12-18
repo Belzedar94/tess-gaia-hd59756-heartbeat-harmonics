@@ -1,0 +1,16 @@
+{
+  "accessed": "2026-12-17T23:29:17Z",
+  "content_type": "application/json",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "q": "\"07300744-3220408\" OR \"073007-3220.7\" OR \"5592935107537583488\" OR \"5592935103232857856\" OR \"112728215\" OR \"J073007.44-322040\" OR \"073007.44-322040\" OR \"J073007-322040\"",
+      "size": 25
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://zenodo.org/api/records"
+  },
+  "sha256": "c5e46b8c1a8b4391a3fb2c8256dc1c5a9de9b08c70089aabd39ae231e5824711",
+  "size": 625
+}

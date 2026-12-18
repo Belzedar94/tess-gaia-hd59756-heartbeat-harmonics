@@ -1,0 +1,1203 @@
+{
+  "ap_rvs.csv": {
+    "accessed": "2026-12-17T23:25:12Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select * from gaiadr4.ap_rvs where source_id=5592935107537583488",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "d35f04b596e467027178688db1cfcc63778b069dce4954efb82482ccc4d3e949",
+    "size": 3054
+  },
+  "ap_xp.csv": {
+    "accessed": "2026-12-17T23:25:15Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select * from gaiadr4.ap_xp where source_id=5592935107537583488",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "03445c4a77a0b884ddd1f906b4df740b3ab62bcb7712e3f27053e8e11d8e1b14",
+    "size": 3176
+  },
+  "asas.txt": {
+    "accessed": "2026-12-17T23:21:08Z",
+    "chunked_complete": true,
+    "counts": [
+      2,
+      431,
+      599
+    ],
+    "nlines": 1032,
+    "post": null,
+    "sha256": "e79ff2d1e0a6cc705305462329bcae08f8fd984bb8d9981d19370a720fee7ff5",
+    "url": "https://www.astrouw.edu.pl/cgi-asas/asas_cgi_get_data?073007-3220.7,asas3"
+  },
+  "btemplate.csv": {
+    "accessed": "2026-12-17T23:26:17Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT TOP 150 source_id,ra,dec,phot_g_mean_mag as g,teff,logg,ag,bp_rp as c,parallax,vbroad as vb,vbroad_error as eb,rvs_spec_sig_to_noise as snr,ruwe,rv_nb_transits as nrv FROM gaiadr4.gaia_source WHERE phot_g_mean_mag<9.0 AND teff BETWEEN 21500 AND 31000 AND logg between 3.65 and 4.5 AND ruwe<1.3 AND rvs_spec_sig_to_noise>100 and vbroad between 55 and 340 and ipd_frac_multi_peak=0 and parallax>0.28 AND fraction_double_lined<0.08",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "108b4b881f0b5f9c234a503fc622a36fe50fb4d9c26e61f167c751914c6a1c82",
+    "size": 25106
+  },
+  "dr3.csv": {
+    "accessed": "2026-12-17T23:25:23Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select source_id,ra,dec,phot_g_mean_mag,parallax,parallax_error,pmra,pmdec,ruwe,astrometric_excess_noise,vbroad,radial_velocity,radial_velocity_error,teff_gspphot,logg_gspphot,ag_gspphot from gaiadr3.gaia_source where source_id=5592935107537583488",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "d9d35fc67a9a357cd2857a1fe8d06aa6f904b25f76a8645db866949d78cfe23b",
+    "size": 365
+  },
+  "epochs.zip": {
+    "members": [
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-107438268718052770.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-111458982260819778.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-112744441710166196.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-115146870354137579.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-116507290930824771.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-123010943192949380.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-85271208996000574.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-73324950175798291.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-69512391052546411.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-56548077969667320.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-55866367297090273.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-52385972566639478.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-44403319968294825.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-43182416175191024.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-38069916218447782.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-125260553983029529.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-35031444886151788.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-23512542737659769.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-97470373810299571.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-98382910135485894.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-109603583244260827.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-94975749301522733.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-94971657044255374.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-90495447401390770.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-86377542242947551.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-100482087831094273.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-103637155587356037.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-106244958176699596.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-106249050494920029.csv",
+      "EPOCH_SPECTRUM_RVS_Gaia_DR4_5592935107537583488-107434176407291119.csv"
+    ],
+    "zip": {
+      "accessed": "2026-12-17T23:19:10Z",
+      "content_type": "application/zip",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": {
+          "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+          "FORMAT": "csv",
+          "ID": "5836546649077319168,5592935107537583488,4103509886016136064,5973672482175580288",
+          "RELEASE": "Gaia DR4",
+          "RETRIEVAL_TYPE": "EPOCH_SPECTRUM_RVS",
+          "USE_ZIP_ALWAYS": "true",
+          "VALID_DATA": "false"
+        },
+        "url": "https://gea.esac.esa.int/data-server/data"
+      },
+      "sha256": "f90bc53ae8ebc3b05ccb0a7ab14b9f773cb98a5807e1bf1db76f9bfa149e5d85",
+      "size": 1052918
+    }
+  },
+  "erass1main.xml": {
+    "accessed": "2026-12-17T23:26:29Z",
+    "content_type": "text/xml",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "FORMAT": "votable",
+        "LANG": "ADQL",
+        "QUERY": "SELECT name,ra,dec,error_radius,b1_flux,b1_flux_error,b0_detect_likelihood,source_extent FROM erass1main WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',112.53100713,-32.34465593,0.03333333))",
+        "REQUEST": "doQuery"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync"
+    },
+    "sha256": "580c066377670fdd64057732454123483715f4c58f2d7ae3834e2d1c046a42e4",
+    "size": 2232
+  },
+  "field.csv": {
+    "accessed": "2026-12-17T23:25:13Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select source_id,ra,dec,phot_g_mean_mag as g,bp_rp,parallax,parallax_error,pmra,pmdec,ruwe from gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',112.53100713,-32.34465593,0.08333333)) and phot_g_mean_mag < 20.7",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "e1ffcefb7de87d970948ef9850a132bef20f908aa9ea46cb28145879a5aa2b60",
+    "size": 254691
+  },
+  "g.csv": {
+    "accessed": "2026-12-17T23:28:16Z",
+    "columns": null,
+    "groups": [
+      0
+    ],
+    "sha256": "e8764198ee5b9f3f758c11b67e167f0b9b66728334eefc750293d620bf704e66",
+    "size": 225325246,
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/data/region=92303/sector_001/EpochPhotometry_92303_001_019.parquet"
+  },
+  "iad.csv": {
+    "members": [
+      "EPOCH_ASTROMETRY_Gaia_DR4_5592935107537583488.csv"
+    ],
+    "zip": {
+      "accessed": "2026-12-17T23:19:56Z",
+      "content_type": "application/zip",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": {
+          "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+          "FORMAT": "csv",
+          "ID": "5836546649077319168,5592935107537583488,4103509886016136064,5973672482175580288",
+          "RELEASE": "Gaia DR4",
+          "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+          "USE_ZIP_ALWAYS": "true",
+          "VALID_DATA": "false"
+        },
+        "url": "https://gea.esac.esa.int/data-server/data"
+      },
+      "sha256": "c4f5698d248456e0c66b314093e9787721ccb9b8e1ce85419d4882e073b9d717",
+      "size": 264789
+    }
+  },
+  "mean.csv": {
+    "accessed": "2026-12-17T23:29:48Z",
+    "columns": null,
+    "combined_transits": 30,
+    "deblended_ccds": 9,
+    "groups": [
+      1
+    ],
+    "has_spikes": false,
+    "invalid_radial_velocity": false,
+    "is_contaminated": false,
+    "sha256": "f4a8db08770017daaaa4751558a12c347dc3272b4c0a8595962c6cb89af99079",
+    "size": 309603353,
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Spectroscopy/RvsMeanSpectrum/data/region=92303/sector_001/RvsMeanSpectrum_92303_001_004.parquet"
+  },
+  "nss_masses0.csv": {
+    "accessed": "2026-12-17T23:26:56Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT * FROM gaiadr4.nss_masses WHERE source_id IN (5592935107537583488)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "d35c9f2b97d2efec606cf97c24e71b76ddf98aa788f82e8800e340e099d41e21",
+    "size": 318
+  },
+  "orbit.csv": {
+    "accessed": "2026-12-17T23:13:49Z",
+    "content_type": "text/csv",
+    "extracted": "header and one exact first-column source_id record",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,solution_type,subtype,ra,dec,parallax,parallax_error,period,period_error,eccentricity,eccentricity_error, inclination,inclination_error,arg_periastron,arg_periastron_error,t_periastron,t_periastron_error,semi_major_axis,semi_major_axis_error, semi_amplitude_primary,semi_amplitude_primary_error,center_of_mass_velocity,center_of_mass_velocity_error, significance,gof,efficiency,flags,rv_n_good_obs_primary,conf_spectro_period,largest_gap_in_phase,mass_function,g_luminosity_ratio,rv_used_in_astrometry FROM gaiadr4.nss_two_body_orbit WHERE solution_type IN ('SB1','SB1ScanAngleK1','EclipsingSpectroSB1','AstroSpectroSB1') AND period BETWEEN 5 AND 480 AND eccentricity between 0.235 and 0.91 AND eccentricity>3.5*eccentricity_error AND semi_amplitude_primary*semi_amplitude_primary*semi_amplitude_primary*period>2200000 AND rv_n_good_obs_primary>=15 AND significance>=10.5 AND gof<5",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "813d7377903d0bddb792748d0115e6a54ce3eac9b1cc132c4a099902020f3226",
+    "size": 2687118
+  },
+  "pixel34.zip": {
+    "accessed": "2026-12-17T23:40:17Z",
+    "content_type": "application/zip",
+    "last_modified": "Thu, 17 Dec 2026 23:40:16 GMT",
+    "request": {
+      "get": {
+        "dec": -32.34465593140213,
+        "ra": 112.53100713342972,
+        "sector": 34,
+        "units": "px",
+        "x": 9,
+        "y": 9
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
+    },
+    "sha256": "5929658bd293a2628d80e222ee1c33b3eeccd27d6264a9847e32e2cc12754309",
+    "size": 5924418
+  },
+  "pixel7.zip": {
+    "accessed": "2026-12-17T23:40:16Z",
+    "content_type": "application/zip",
+    "last_modified": "Thu, 17 Dec 2026 23:40:16 GMT",
+    "request": {
+      "get": {
+        "dec": -32.34465593140213,
+        "ra": 112.53100713342972,
+        "sector": 7,
+        "units": "px",
+        "x": 9,
+        "y": 9
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
+    },
+    "sha256": "d34ff5d1732168472feec9d62732f019c0759d5d398b2b2f4a56795659f54c9c",
+    "size": 1883778
+  },
+  "pixel88.zip": {
+    "accessed": "2026-12-17T23:40:21Z",
+    "content_type": "application/zip",
+    "last_modified": "Thu, 17 Dec 2026 23:40:19 GMT",
+    "request": {
+      "get": {
+        "dec": -32.34465593140213,
+        "ra": 112.53100713342972,
+        "sector": 88,
+        "units": "px",
+        "x": 9,
+        "y": 9
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
+    },
+    "sha256": "3cff523e2d2f3d725d86ca14116df56da27cb37b8657feab8faaf48e144dba04",
+    "size": 19817538
+  },
+  "pixels.zip": {
+    "accessed": "2026-12-17T23:19:34Z",
+    "content_type": "application/zip",
+    "last_modified": "Thu, 17 Dec 2026 23:19:32 GMT",
+    "request": {
+      "get": {
+        "dec": -32.34465593140213,
+        "ra": 112.53100713342972,
+        "sector": 61,
+        "units": "px",
+        "x": 9,
+        "y": 9
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
+    },
+    "sha256": "29e7c9cbe7c6a3bd370d188f591d33509bdaaf56b495283b0cb0c28b7315e7e3",
+    "size": 18103938
+  },
+  "position.csv": {
+    "accessed": "2026-12-17T23:15:31Z",
+    "content_type": "text/csv",
+    "extracted": "header and one exact first-column source_id record",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec FROM gaiadr4.gaia_source WHERE source_id IN (1972187688865062656,2010931626758035456,2063534599488783104,2073222877489504896,2168583864560727040,3129134746043549184,3169875053464850560,334413957624428544,4103509886016136064,426670233109361920,4321245662578736512,4778314639091806592,4929453163848994944,506600467840149248,5216119965747497600,523380935121083648,5513652107193162112,5592935107537583488,5620357198109946880,5693809664394419328,5711102267877472512,5836546649077319168,5846722732217032576,5864927518133232896,5962188010203920256,5973672482175580288,6130800252925754112,6139174404059763328,6361221709294674048)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "ce1edd6a4692cb5840e2321ad82790d700793f66b335f723841866e7399cfd45",
+    "size": 1679
+  },
+  "response.npz": {
+    "files": {
+      "BP.xml": {
+        "accessed": "2026-12-17T17:31:50Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "GAIA/GAIA3.Gbp"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "84bb0910753d4815c8638a0ea7a16cee8b75ede88ef4b188044f265afb2a5fd8",
+        "size": 46090
+      },
+      "GALEX_NUV.xml": {
+        "accessed": "2026-12-17T17:30:53Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "GALEX/GALEX.NUV"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "8b11f71db6ab717ec1c746c93c7b887ce65935d59fbad8f314f3ddc50c49a0fc",
+        "size": 121689
+      },
+      "H.xml": {
+        "accessed": "2026-12-17T17:31:50Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "2MASS/2MASS.H"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "1d91e40c2943dcdc76226a7cdbbafaf7a23a8bd2a6395c2f14660d105702cf9f",
+        "size": 11870
+      },
+      "J.xml": {
+        "accessed": "2026-12-17T17:31:50Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "2MASS/2MASS.J"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "b4ed648ed9dd575234e84322dac582e34f5cb069f53fcab58cf6e32a9b3cd17f",
+        "size": 16476
+      },
+      "Ks.xml": {
+        "accessed": "2026-12-17T17:31:50Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "2MASS/2MASS.Ks"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "ac4009af55a5dabbebfc04a40440075d41c36aceb78da3f240a314b8998ec7ac",
+        "size": 13567
+      },
+      "RP.xml": {
+        "accessed": "2026-12-17T17:31:50Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "GAIA/GAIA3.Grp"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "d0c353d2d27eec571448fb90174d352f4ade323658049f9094ae626164a5c4b2",
+        "size": 50356
+      },
+      "W1.xml": {
+        "accessed": "2026-12-17T17:31:51Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "WISE/WISE.W1"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "68ca3cae986e6aaf00b9563e54bd4cee1460cc36d79bfdf03cd7f6faa7f3efb3",
+        "size": 19579
+      },
+      "W2.xml": {
+        "accessed": "2026-12-17T17:31:51Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "WISE/WISE.W2"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "000513229c6c251be4f3f27b469a4e3775cd2751f9170756d74f6f059276f6a5",
+        "size": 22119
+      },
+      "ckp00_10000.fits": {
+        "accessed": "2026-12-17T17:32:08Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:28 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_10000.fits"
+        },
+        "sha256": "6c1fbee0d652d071b2e5f352598753b34dd71d684e6adff66f2fec4646b7b50d",
+        "size": 69120
+      },
+      "ckp00_10500.fits": {
+        "accessed": "2026-12-17T17:32:08Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_10500.fits"
+        },
+        "sha256": "1c77301b16181e162dc09dbb6e23494516657ca2fbbfad8e99507428d337d58e",
+        "size": 69120
+      },
+      "ckp00_11000.fits": {
+        "accessed": "2026-12-17T17:32:08Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:29 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_11000.fits"
+        },
+        "sha256": "7e9d8edb30b71f6241eaedf1bb439b7f163e608e6f713eaa38ed95a7726e7684",
+        "size": 69120
+      },
+      "ckp00_11500.fits": {
+        "accessed": "2026-12-17T17:32:09Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_11500.fits"
+        },
+        "sha256": "941d0b4cbb56a9935fb4687e579df17c5b5eca71810951dfd82b1fda78343d89",
+        "size": 69120
+      },
+      "ckp00_12000.fits": {
+        "accessed": "2026-12-17T17:32:09Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_12000.fits"
+        },
+        "sha256": "26bd62252067b007187bdc545c8e941b3d37e3b5cd03358931eb749a8fdf98d3",
+        "size": 69120
+      },
+      "ckp00_12500.fits": {
+        "accessed": "2026-12-17T17:32:09Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:31 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_12500.fits"
+        },
+        "sha256": "46fd0271fba1ac70da899ccdff51f7af70b77775f0c7b5b52f39e363b151dce9",
+        "size": 69120
+      },
+      "ckp00_13000.fits": {
+        "accessed": "2026-12-17T17:32:09Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:29 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_13000.fits"
+        },
+        "sha256": "29d9017bd39f871c6db84add30bdd4637a14f3476ff203f249212398ab9fbe0d",
+        "size": 69120
+      },
+      "ckp00_14000.fits": {
+        "accessed": "2026-12-17T17:32:10Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_14000.fits"
+        },
+        "sha256": "769aba1ef7b66285f4ec1bab571e6a9199d8c5116d25544901419a591a7b1b7c",
+        "size": 69120
+      },
+      "ckp00_15000.fits": {
+        "accessed": "2026-12-17T17:32:10Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:28 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_15000.fits"
+        },
+        "sha256": "2f5dba78b257e48436b4d9780a1759ba7615cfd447a4bf7735c00837d7fe8cef",
+        "size": 69120
+      },
+      "ckp00_16000.fits": {
+        "accessed": "2026-12-17T17:32:10Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:29 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_16000.fits"
+        },
+        "sha256": "eaafbf715c590b4d470dbc6d6d86facd6d8bd45d137db0f210fddc2c4b12444a",
+        "size": 69120
+      },
+      "ckp00_17000.fits": {
+        "accessed": "2026-12-17T18:22:02Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:29 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_17000.fits"
+        },
+        "sha256": "39b1cbe45a7b363cb8573471c6ca238aa48b8bd9d01993c49575bd897120a72b",
+        "size": 69120
+      },
+      "ckp00_18000.fits": {
+        "accessed": "2026-12-17T18:22:02Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:29 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_18000.fits"
+        },
+        "sha256": "9502b9853c0f05f93515a0467d33fa2e20189a6d7b3c4e864ba37a9944596a72",
+        "size": 69120
+      },
+      "ckp00_19000.fits": {
+        "accessed": "2026-12-17T18:22:03Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:31 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_19000.fits"
+        },
+        "sha256": "f680a5cbeb8331d5ce3ea75ac01543d1db51aa07821a8c98668ad9b460b1b457",
+        "size": 69120
+      },
+      "ckp00_20000.fits": {
+        "accessed": "2026-12-17T18:22:02Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:29 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_20000.fits"
+        },
+        "sha256": "9ddda643af3867817d0b71e0764cdb4535f72ac9bd2f8e8b032d5d28b51446b2",
+        "size": 69120
+      },
+      "ckp00_21000.fits": {
+        "accessed": "2026-12-17T18:22:03Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_21000.fits"
+        },
+        "sha256": "5462b068765caad2dc9b578d1e461ae398a3372033d2541928e9f22062bf04a8",
+        "size": 69120
+      },
+      "ckp00_22000.fits": {
+        "accessed": "2026-12-17T18:22:03Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_22000.fits"
+        },
+        "sha256": "da63bb9759d27328f46135741301f44a37f169a1688e673aaf19c001c752a243",
+        "size": 69120
+      },
+      "ckp00_23000.fits": {
+        "accessed": "2026-12-17T18:22:04Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:29 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_23000.fits"
+        },
+        "sha256": "65e1fad7441e2576e2c1b1d5317afc63bcdf7ba4aa5c3430cab746b29837a34c",
+        "size": 69120
+      },
+      "ckp00_24000.fits": {
+        "accessed": "2026-12-17T18:22:04Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_24000.fits"
+        },
+        "sha256": "251af8664e7f6cc55cd2cb2278d6dcc6c0bb535a442bb0d755e30dc45d1b6a02",
+        "size": 69120
+      },
+      "ckp00_25000.fits": {
+        "accessed": "2026-12-17T18:22:04Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_25000.fits"
+        },
+        "sha256": "13f528d9aa8968baddcff72a013949dad5294766faad231dfba4454a2e70a9df",
+        "size": 69120
+      },
+      "ckp00_26000.fits": {
+        "accessed": "2026-12-17T18:22:05Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:28 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_26000.fits"
+        },
+        "sha256": "067aa304f47af49a3862d362de2aa72400feecfe2dcbc7d8a2818fb03112037f",
+        "size": 69120
+      },
+      "ckp00_27000.fits": {
+        "accessed": "2026-12-17T18:22:05Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_27000.fits"
+        },
+        "sha256": "66a2934d587d8335ce933dc27e412d5aaf248fea955bd6a6168f4422be661ec2",
+        "size": 69120
+      },
+      "ckp00_28000.fits": {
+        "accessed": "2026-12-17T18:22:05Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:29 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_28000.fits"
+        },
+        "sha256": "8ea0883c27cdfda7d934a1636f9fa34da1d65c5a240b9b82c9b44eb0caeb8785",
+        "size": 69120
+      },
+      "ckp00_29000.fits": {
+        "accessed": "2026-12-17T18:22:05Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_29000.fits"
+        },
+        "sha256": "856b258ba0e19b3e9368f7d1b319153bdff3232631cefe35aca12e495a580fe1",
+        "size": 69120
+      },
+      "ckp00_30000.fits": {
+        "accessed": "2026-12-17T18:22:05Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_30000.fits"
+        },
+        "sha256": "f266edb8ff252a93723b283163918f9b48df76065dcaf17a4b92b4c4fdb9b4fd",
+        "size": 69120
+      },
+      "ckp00_31000.fits": {
+        "accessed": "2026-12-17T18:22:06Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:30 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_31000.fits"
+        },
+        "sha256": "8a2dc4d8e19e388bba24842fa6117693b4f4ee2a6f8e4d32afa13a9cbd003e2d",
+        "size": 69120
+      },
+      "ckp00_32000.fits": {
+        "accessed": "2026-12-17T18:22:06Z",
+        "content_type": "application/octet-stream",
+        "last_modified": "Thu, 16 Jul 2020 18:58:28 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_32000.fits"
+        },
+        "sha256": "cf31c99c36e91ce61b75e4ee0ef7291c4f6794b896c2d7c7eef44be68f429044",
+        "size": 69120
+      },
+      "g.xml": {
+        "accessed": "2026-12-17T17:31:50Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "GAIA/GAIA3.G"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "5ca330f92ccd0956e69a8f0521688634fa33896657e619a77342acbf4a020371",
+        "size": 74496
+      },
+      "i.xml": {
+        "accessed": "2026-12-17T17:31:49Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "SkyMapper/SkyMapper.i"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "a196a0ced9cfd23998591e749736cbaa5da205ec1fe33dde5f23c12800ae04d8",
+        "size": 9971
+      },
+      "mamajek.txt": {
+        "accessed": "2026-12-17T17:30:54Z",
+        "content_type": "text/plain",
+        "last_modified": "Sun, 17 Apr 2022 08:33:47 GMT",
+        "request": {
+          "get": null,
+          "headers": null,
+          "post": null,
+          "url": "https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt"
+        },
+        "sha256": "1de2edeec17bb3346e0e4e70b999de5ee29947df38474e64cddb7cfacc164b7f",
+        "size": 55680
+      },
+      "r.xml": {
+        "accessed": "2026-12-17T17:31:49Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "SkyMapper/SkyMapper.r"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "10e5fa0b4ae2c63a3d208ba15c51f8a23ae64efde7f675892f844f3734c99b87",
+        "size": 10813
+      },
+      "sky_g.xml": {
+        "accessed": "2026-12-17T17:32:31Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "SkyMapper/SkyMapper.g"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "d0a542657876c7e5ffb0904a5ff163746dc424abe40f0f8dcdc870db8ab2acdc",
+        "size": 11381
+      },
+      "u.xml": {
+        "accessed": "2026-12-17T17:31:49Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "SkyMapper/SkyMapper.u"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "711165ae42cc6c5567e1f19332da5e480b1725bf6cbad7872abf91268797f913",
+        "size": 8121
+      },
+      "v.xml": {
+        "accessed": "2026-12-17T17:31:49Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "SkyMapper/SkyMapper.v"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "0255b36b1f5f77921151dd438dfef29be40b7200af3aa3dd81cb13f991d95129",
+        "size": 7872
+      },
+      "z.xml": {
+        "accessed": "2026-12-17T17:31:49Z",
+        "content_type": "text/xml;charset=UTF-8",
+        "last_modified": null,
+        "request": {
+          "get": {
+            "ID": "SkyMapper/SkyMapper.z"
+          },
+          "headers": null,
+          "post": null,
+          "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php"
+        },
+        "sha256": "ae29e593aec616a077c9d69a79ceb69ee4b31b4d4b0ffcaad5dfa5b6fb9645e8",
+        "size": 10952
+      }
+    },
+    "method": "STScI CK04 solar, linear interpolation, SVO synthetic filter responses including Vega zero points, CCM89 Rv=3.1, dwarf table columns 30,1,6 from Pecaut and Mamajek. See README."
+  },
+  "rv.csv": {
+    "accessed": "2026-12-17T23:16:17Z",
+    "columns": null,
+    "groups": [
+      1
+    ],
+    "sha256": "2daea8d2fe7a1330e67226d080bf3fc8f7a3eafdcebc0546c7d03d160743a175",
+    "size": 278492296,
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Spectroscopy/RvsEpochParametersSingle/data/region=92303/sector_001/RvsEpochParametersSingle_92303_001_001.parquet"
+  },
+  "s34.fits": {
+    "accessed": "2026-12-17T23:16:54Z",
+    "content_type": "application/octet-stream",
+    "last_modified": "Thu, 16 Sep 2021 22:20:10 GMT",
+    "request": {
+      "get": {
+        "uri": "mast:HLSP/qlp/s0034/0000/0001/1272/8215/hlsp_qlp_tess_ffi_s0034-0000000112728215_tess_v01_llc.fits"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file"
+    },
+    "sha256": "6b310b7657fb574400b7f6937054062db11cc25f3db7da37b6dcd2a00da29d57",
+    "size": 204480
+  },
+  "s61.fits": {
+    "accessed": "2026-12-17T23:16:55Z",
+    "content_type": "application/octet-stream",
+    "last_modified": "Tue, 29 Aug 2023 11:26:52 GMT",
+    "request": {
+      "get": {
+        "uri": "mast:HLSP/tess-spoc/s0061/target/0000/0001/1272/8215/hlsp_tess-spoc_tess_phot_0000000112728215-s0061_tess_v1_lc.fits"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file"
+    },
+    "sha256": "154628e9b01ff3dc3886a60870bd71a800b405f1979e2d136f1271795f6c4356",
+    "size": 1128960
+  },
+  "s7.fits": {
+    "accessed": "2026-12-17T23:18:17Z",
+    "content_type": "application/octet-stream",
+    "last_modified": "Tue, 06 Oct 2020 18:01:53 GMT",
+    "request": {
+      "get": {
+        "uri": "mast:HLSP/qlp/s0007/0000/0001/1272/8215/hlsp_qlp_tess_ffi_s0007-0000000112728215_tess_v01_llc.fits"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file"
+    },
+    "sha256": "cab749acb3eaea616ed0cd63c3f80ac03b986871db7b32153d30da9280c5df5d",
+    "size": 72000
+  },
+  "s88.fits": {
+    "accessed": "2026-12-17T23:18:19Z",
+    "content_type": "application/octet-stream",
+    "last_modified": "Tue, 11 Mar 2025 19:17:40 GMT",
+    "request": {
+      "get": {
+        "uri": "mast:HLSP/qlp/s0088/0000/0001/1272/8215/hlsp_qlp_tess_ffi_s0088-0000000112728215_tess_v01_llc.fits"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file"
+    },
+    "sha256": "4265b0307626a998f1761a29ff4d945978dce9bb65fa5a6789f257489cc75bd8",
+    "size": 714240
+  },
+  "source.csv": {
+    "accessed": "2026-12-17T23:13:54Z",
+    "content_type": "text/csv",
+    "extracted": "header and one exact first-column source_id record",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,astrometry_origin,ipd_frac_multi_peak as mp,blended,phot_variable_best_class as var,teff,logg,mh,ag,ebpminrp as eb,ap_origin,vbroad as vb,vbroad_error as evb,fraction_double_lined as dbl,rv_assumed_sb2 as sb2,rvs_spec_sig_to_noise as snr,rv_nb_transits,ecl_lat,l,b,tentative_parallax_bias FROM gaiadr4.gaia_source WHERE source_id IN (5414335657097888640,5414456195362229248,5418770301030465920,5423980886638500096,5425138878539100928,5427179297244973184,5427894220320206080,542812230460690304,5430648252128724736,5441967694272497920,5446476516579281920,5450626004742070272,546259714806595072,5466294423394517632,5479308895856362496,5513478109480604672,5513652107193162112,5518482257475828096,5519694129754297088,5520618200555040896,5524081490377439232,5525835108348830336,552850840338331136,5529054959433668864,5531472922941719808,5531530131907581568,5532547828694448512,5534619205518764288,5538388885439272832,5538762715088323968,5540202632950723456,5543033909755656192,5543469385079765760,5546912814978540160,5566071495844626688,5581669923709400448,5587284923439729792,5590034149183567104,5592935107537583488,5593656352804862208,5595331871088695168,5595603308717909888,5596209036546949120,5596971792684734208,5598264921435852544,5598357005536494336,5599706003226672128,5600515823595246464,5600744938635746816,5601840911209981568,5605539290367928448,5607086509376512896,5609753340474602624,5609986814899547264,5616340171040985088,5617212560494077696,5617648349364149376,5618638115987150464,5618707350853870208,5620357198109946880,5620960903014427520,5620984095837652736,5621012167744693504,5622871888583930368,5626307037786827264,5626405822035617280,5626573458894208384,5627160087009915392,5628835880168615680,5635214353273415808,5642020089741293696,5643204469923937152,5644248486272250752,5644875040405495424,5645198846577841792,5645263232424366848,5645569485074543104,5675600961550584576,5689278439522987904,5693025918759858304,5693809664394419328,5696491918700127488,5697096104651320320,5698084561292928384,5698490216671584640,5698665829293597824,5699145830537188736,5699484999813340928,5705549150030613504,5710246813460508288,5710325119304659712,5711102267877472512,5717937759863682048,5737921826072910464,573803404498815488,5743135229175531392,5745401498734248960,5746278114443715584,5753051930704889600,5790017241055141504,5791189144351779968,5792044671778838912,5793788428502469120,5794238021373022976,5794953494205092096,5795297164615236096,5795374474028674688,5799778563544582656,5805632333392762880,5808375305672368128,5817831277479136256,5818699509391188992,5818834032074089600,582118083225800960,5821280754691298816,5822966576587744512,5825013150012086144,582646540297487104,5826983268697829248,5827612803483703808,5832258278805904640,5834599173442036992,5835883604830167680,5836546649077319168,5840828147287103488,5843662482110097280,5844261093157821568,5844668638333068160,5846722732217032576,5847033275529398016,5847778984942294016,5847878937420857728,5849365060490344576,5849985017624423296,5853395217283266816,5853494997964810368,5853912919803469568,5854537545470140672,5855928427672538240,5861474566160830336,5862440457094041984,5864483074851445120,5864845531372663040,5864927518133232896,5865861896764991488,5866462882942275840,5866518305190196096,5867221099296252672,5867955092043265408,5869207813732660096,5870252826480974976,5870576121615840256,5871026264189833600,5871947246960431104,5876501939504404480,5876898657065130368,5878327163166059776,5879908363949094784,5886550028346334720,5891331705672199808,5891751719114765184,5896710550894651392,5898805154900552192,5900970093309851008,5910965959656650112,5916119228910523008,5917564227707017856,5930209917096315136,5931246829660925184,5934650677140103424,5938785528025440256,5939868100256112128,5940217779317164032,5941117970120105088,5941221014979707136,5941689303870322688,5946633837676949504,5950332010681658496,5952568146826638976,5955462542436013696,5956461276951682048,5959405799104072960,5959754417336685440,5961404333286294656,5962188010203920256,5967637881340551936,5973169489975849088,5973672482175580288,5980067374937336832,5982733312681756160,5995395773939588736,5996428112269947648,6015885276184312832,6019189205591957504,6027444643782762496,6035217851708173696,6037497478595477632,6044433301022928384,6045650357318949248,6046256566180645376,6052980320302973568,6053335913587106304,6055794971327017088,6055940141217235456,6058848143323566848,6061168215916045184,6061329156932119424,6061630972871715840,6070985269887467392,6071046743785673600,6071056398872719360,6073486285194403584,6073620047655268480,6084150036143392640,6092189940044034816,6095404804661608576,609674047937148928,6117404524808179712,6120363963426707072,6127097578799949440,6130800252925754112,6137381512909185536,6139174404059763328,6139997736405317632,6158016288145804416,6175101844144722304,6201856638543492480,6204718289352387072,6216540272732605312,6240390599787229824,6278631893375809152,631912460882457600,6361221709294674048,6372964527841387776,6387602188702034944,640687590168708992,6407824921956578048,6457599675906808576,6560681364912256384,6569636023831242624,6632824647841339136,6634933721603102848,6642055602011111424,6647922767856772224,6649847596103468032,6663017344516885376,6685789226759468544,6695082986232129920,6697413641646958080,6699793775082464384,6707074809812258304,6717087576861271808,6719667443457847040,6722098502333036672,6728644715381668224,6750939512658622976,6752616100388584320,6769457934168014720,678626243181961472,6794165785807263616,6836118304798285696,6864701239141728000,6880928622016083584,6901732966857405568,70177051197325440,706291879882172416,734044064466407040,734512937456430208,7434146008358272,75529581176099840,772533641523502464,812299953444010880,851062853627545216,872510099237651584,873487878608488832,902241310266610816,920702247935488896,922132399029177088,922165182516306816,931354896404331520,939160814784301952,941932919818048256,943145341842693376,955640913535780864,956473239540889600,957139784105500032,971037679800084224,978773981052020352,996550477030089856)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "1b4bf032f4a611e4ae526db6c4f967e1b921f2deeb264afcd1ed474f2493e851",
+    "size": 74528
+  },
+  "spurious_signal0.csv": {
+    "accessed": "2026-12-17T23:26:33Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT * FROM gaiadr4.spurious_signal WHERE source_id IN (5592935107537583488)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "3e563fdbc74cc465a21c8095a0019cadb94786f1c5142849749ebd55d7b50bd3",
+    "size": 1201
+  },
+  "swift2sxps.xml": {
+    "accessed": "2026-12-17T23:26:29Z",
+    "content_type": "text/xml",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "FORMAT": "votable",
+        "LANG": "ADQL",
+        "QUERY": "SELECT name,ra,dec,error_radius,count_rate_fb,detect_flag FROM swift2sxps WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',112.53100713,-32.34465593,0.03333333))",
+        "REQUEST": "doQuery"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync"
+    },
+    "sha256": "95fca49b8dd3e0e28cebfefb16f047588342fb761917519861703eb7b0f08905",
+    "size": 1780
+  },
+  "td1.tsv": {
+    "accessed": "2026-12-17T23:30:11Z",
+    "content_type": "text/tab-separated-values",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "-c": "112.531007 -32.344656",
+        "-c.rs": "25",
+        "-out.all": "1",
+        "-out.max": "12",
+        "-source": "II/59B/catalog"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+    },
+    "sha256": "8cbe2dd4a6b12f56250af3f74606391b89a12762f15e78f9e138368dedc9ea38",
+    "size": 4111
+  },
+  "templates.zip": {
+    "accessed": "2026-12-17T23:29:57Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "4069736260374014080,3434659649824599680,5978978862767265664,1904921422887383168,4259966787183702400,2196984971452315392,5963133113459481600,1856494498391636224",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "MEAN_SPECTRUM_RVS",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "eac99aad55400bad3fc0821903ad12c5e42a21fcb5d7ca7709b2f30e4deec525",
+    "size": 97681
+  },
+  "tic.json": {
+    "accessed": "2026-12-17T23:15:50Z",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "request": "{\"service\": \"Mast.Catalogs.Tic.Cone\", \"format\": \"json\", \"params\": {\"ra\": 112.53100713342972, \"dec\": -32.34465593140213, \"radius\": 0.002}}"
+      },
+      "url": "https://mast.stsci.edu/api/v0/invoke"
+    },
+    "sha256": "e18968d350ff9654990b0b511f9cc6b8f2c338b9379659eb4592e3d842366aac",
+    "size": 6536
+  },
+  "vari_summary0.csv": {
+    "accessed": "2026-12-17T23:27:31Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT * FROM gaiadr4.vari_summary WHERE source_id IN (5592935107537583488)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "443877bf553690d1eaec47bedf0ee0f3dd87f1c78dfc97a252f346ddff2aec2e",
+    "size": 3589
+  },
+  "xmmssc.xml": {
+    "accessed": "2026-12-17T23:26:28Z",
+    "content_type": "text/xml",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "FORMAT": "votable",
+        "LANG": "ADQL",
+        "QUERY": "SELECT name,ra,dec,error_radius,ep_flux,ep_flux_error FROM xmmssc WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',112.53100713,-32.34465593,0.03333333))",
+        "REQUEST": "doQuery"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync"
+    },
+    "sha256": "9a76a6bb32ab0c966e457eb46bbda84c8ed293b76c621a72197a46100ce3e96e",
+    "size": 1789
+  },
+  "xp.csv": {
+    "method": "GaiaXPy calibrate(xp_raw.csv, release=\"DR4\",save_file=False). nm, W/m2/nm and formal error. GaiaXPy 3.0.0. See xp_raw.csv.",
+    "sha256": "c279c65b979cb511b23d7e985ae9e0490c9ff1888f1b102701ddadbebd63f815"
+  },
+  "xp_raw.csv": {
+    "members": [
+      "MEAN_SPECTRUM_XP_Gaia_DR4_5592935107537583488.csv"
+    ],
+    "zip": {
+      "accessed": "2026-12-17T23:21:03Z",
+      "content_type": "application/zip",
+      "last_modified": null,
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": {
+          "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+          "FORMAT": "csv",
+          "ID": "5836546649077319168,5592935107537583488,4103509886016136064,5973672482175580288",
+          "RELEASE": "Gaia DR4",
+          "RETRIEVAL_TYPE": "MEAN_SPECTRUM_XP",
+          "USE_ZIP_ALWAYS": "true",
+          "VALID_DATA": "false"
+        },
+        "url": "https://gea.esac.esa.int/data-server/data"
+      },
+      "sha256": "a2ee5755efafbbfc7fbbc261f7034007b4257a4374a589a7c7db6833c34a5e95",
+      "size": 67575
+    }
+  }
+}
